@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-11-29T20:50:40+00:00",
+"last_run": "2026-11-30T02:38:55+00:00",
 "pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
@@ -1797,6 +1797,11 @@
 "page": "3ecb0cb5-8078-8100-bff5-eca0cf7e91d7",
 "score": 68,
 "score_v": 1
+},
+"SimplifyJobs:109de3bd-9aef-4044-ad42-35fe6dec74ac": {
+"cross": "blackhall powis|graduate gis analyst|inverness uk",
+"first_seen": "2026-11-30T02:38:55+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:10be1db7-3520-4bf0-bf9b-642f5e2f703b": {
 "cross": "element solutions|junior data engineer|remote in usa",
@@ -26245,8 +26250,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2158,
-"last_success": "2026-11-29T20:50:40+00:00"
+"count": 2157,
+"last_success": "2026-11-30T02:38:55+00:00"
 }
 }
 }
