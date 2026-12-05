@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-05T10:32:43+00:00",
+"last_run": "2026-12-05T18:55:27+00:00",
 "pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
@@ -14058,6 +14058,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:820a36bc-a4b9-4755-9d3b-32bf83d00c95": {
+"cross": "intercontinental exchange|analyst market data|atlanta ga",
+"first_seen": "2026-12-05T18:55:27+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:821b8f90-dfea-4ed9-b42f-afc50d5fe33f": {
 "cross": "spacex|software engineer starlink mobile|sunnyvale ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -14679,6 +14684,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:87edc6d3-fb9e-4a43-a841-07c12a18b721": {
+"cross": "spade|data qa specialist|remote in usa",
+"first_seen": "2026-12-05T18:55:27+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:87f322af-ad80-4204-84c9-8fd007bad17c": {
 "cross": "palo alto networks|software engineer|california",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -14813,6 +14823,13 @@
 "cross": "the boeing company|entry level software engineer developers|el segundo ca seal beach ca",
 "dup": true,
 "first_seen": "2026-10-26T23:49:49+00:00"
+},
+"SimplifyJobs:892c38fe-a6cc-4f92-b1cb-c81c56239481": {
+"cross": "booz allen|ai devops analyst|mclean va",
+"first_seen": "2026-12-05T18:55:27+00:00",
+"page": "42db0cb5-8078-819f-aadf-fc6334bd80bc",
+"score": 43,
+"score_v": 1
 },
 "SimplifyJobs:8931b28b-82ca-4fea-acb0-322f33bea17a": {
 "cross": "berkshire hathaway energy|software engineer|davenport ia des moines ia las vegas nv portland or reno nv richmond va sioux city ia",
@@ -22783,6 +22800,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:d3b1b57b-fec7-4885-88e4-b966925bde6e": {
+"cross": "amentum|c c gui developer|houston tx",
+"first_seen": "2026-12-05T18:55:27+00:00",
+"page": "42db0cb5-8078-8144-873d-e6e4d960d4bf",
+"score": 49,
+"score_v": 1
+},
 "SimplifyJobs:d3bdb070-74f3-4fe0-ad6a-508f9dc3d75a": {
 "cross": "veeva systems|associate software engineer engineering development program|boston ma",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -27631,8 +27655,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2132,
-"last_success": "2026-12-05T10:32:43+00:00"
+"count": 2131,
+"last_success": "2026-12-05T18:55:27+00:00"
 }
 }
 }
