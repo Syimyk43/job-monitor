@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-05T02:01:49+00:00",
+"last_run": "2026-12-05T10:32:43+00:00",
 "pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
@@ -2805,6 +2805,11 @@
 "cross": "primetals technologies|engineer 1 configuration|orlando fl",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:1a04f47b-5a75-4605-b380-2b6bd83744b5": {
+"cross": "abaka ai|researcher multimodal|mountain view ca",
+"first_seen": "2026-12-05T10:32:43+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:1a0886f4-50a5-4cd9-b34a-19b40a719143": {
 "cross": "sigma defense|software engineer|fairmont wv",
@@ -7210,6 +7215,11 @@
 "first_seen": "2026-11-13T15:39:17+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:4293f361-bd71-40ec-bd4e-f75260d0ee54": {
+"cross": "intercontinental exchange|analyst market data|atlanta ga bedford ma",
+"first_seen": "2026-12-05T10:32:43+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:42a206f0-1b61-4216-9e0b-24806866d8e8": {
 "cross": "information services corporation|developer|toronto on canada",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -9141,6 +9151,11 @@
 "score": 74,
 "score_v": 1
 },
+"SimplifyJobs:54aef459-d701-4023-bc0e-76ae00aee635": {
+"cross": "abaka ai|researcher coding and agents|mountain view ca",
+"first_seen": "2026-12-05T10:32:43+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:54c270cc-ece5-4a51-9ac6-47e6877451ae": {
 "cross": "peopletec|software engineer|huntsville al",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -9914,6 +9929,11 @@
 "page": "42bb0cb5-8078-81bb-8d1c-eea8544e95f1",
 "score": 63,
 "score_v": 1
+},
+"SimplifyJobs:5bfc3421-735c-42d1-9c2c-94e55f019107": {
+"cross": "abaka ai|researcher ai for science|mountain view ca",
+"first_seen": "2026-12-05T10:32:43+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:5c040685-d1e0-4cc2-8e72-620b4ed182d4": {
 "cross": "martin s point health care|associate enterprise data engineer|portland me",
@@ -11333,6 +11353,11 @@
 "score": 61,
 "score_v": 1
 },
+"SimplifyJobs:6928373d-a803-4768-8002-eccfe408b430": {
+"cross": "invesco|early career analyst real estate data science|dallas tx",
+"first_seen": "2026-12-05T10:32:43+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:693ebc18-2528-4b4e-822a-53fa49691c64": {
 "cross": "booz allen|junior c software engineer|beavercreek oh",
 "first_seen": "2026-11-13T00:10:45+00:00",
@@ -12710,6 +12735,11 @@
 "page": "3ffb0cb5-8078-816d-86b4-e213351e7827",
 "score": 73,
 "score_v": 1
+},
+"SimplifyJobs:76125d72-02fe-4d66-bc00-fdfb2bafa969": {
+"cross": "id plans|field data specialist|arlington county arlington va",
+"first_seen": "2026-12-05T10:32:43+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:76174b12-915d-4e52-89b3-df3db4eca70d": {
 "cross": "american express|software engineer 2 enterprise technology services|phoenix az",
@@ -15031,6 +15061,11 @@
 "cross": "caci|entry level software engineer|annapolis junction md",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:8b26914b-b550-4115-ab08-b1eb46a84c0e": {
+"cross": "invesco|early career analyst real estate data science|dallas tx",
+"first_seen": "2026-12-05T10:32:43+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:8b2ac290-4592-4349-9f0f-52381aae132f": {
 "cross": "tiktok|data scientist graduate multimedia|san jose ca",
@@ -24370,6 +24405,11 @@
 "score": 59,
 "score_v": 1
 },
+"SimplifyJobs:e24698e8-7510-4734-b159-bad8f9881e63": {
+"cross": "university of chicago|staff engineer|chicago il lemont il",
+"first_seen": "2026-12-05T10:32:43+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:e25c595d-2be1-4931-921c-4ed75b55ddfe": {
 "cross": "dellfor technologies|entry level net developer|sf",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -25197,6 +25237,11 @@
 "SimplifyJobs:e9fbe253-4c0b-4fd1-9213-529c36cc87a4": {
 "cross": "hewlett packard|channel enablement and digital entry|spring tx vancouver wa",
 "first_seen": "2026-10-01T21:15:18+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:ea02a8f4-bc75-4d64-b26d-eb36800bfa2d": {
+"cross": "dallas behavioral healthcare hospital|data analyst|texas",
+"first_seen": "2026-12-05T10:32:43+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:ea0b88af-0be4-4763-8a7c-a4250bdf721f": {
@@ -27586,8 +27631,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2127,
-"last_success": "2026-12-05T02:01:49+00:00"
+"count": 2132,
+"last_success": "2026-12-05T10:32:43+00:00"
 }
 }
 }
