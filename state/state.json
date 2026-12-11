@@ -1,7 +1,18 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-11T01:56:55+00:00",
-"pending_digest": [],
+"last_run": "2026-12-11T17:59:35+00:00",
+"pending_digest": [
+{
+"rt": "Other SWE",
+"t": "Zotec Partners - Software Engineer 1",
+"u": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I"
+},
+{
+"rt": "Platform",
+"t": "BNSF Railway - Product \u2013 Platform & Enterprise Full Stack Software Engineer",
+"u": "https://bnsf.jobs2web.com/job/REMOTE-Product,-Platform-&-Enterprise-Full-Stack-Software-Engineer-III-(Remote-US)-US-76131/1413334400/?ats=successfactors"
+}
+],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -117,6 +128,11 @@
 "first_seen": "2026-10-19T11:11:28+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:00e6ad32-f069-48b3-b151-c77a4d0ff52b": {
+"cross": "manulife financial|graduate recruitment opportunities technology|boston ma",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:00e9ac82-474b-46a0-bc46-aa9e240f3efd": {
 "cross": "amazon|software development engineer early career|vancouver bc canada",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -198,6 +214,11 @@
 "cross": "howden|data analyst apprentice|cheltenham uk",
 "first_seen": "2026-10-09T05:58:32+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:0196bcaf-4539-41d6-92c3-0c55e7866133": {
+"cross": "nology|java software engineer|edinburgh uk glasgow uk london uk newcastle upon tyne uk",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "non-US location"
 },
 "SimplifyJobs:01a98038-5e8b-421a-9505-1e936c4c1648": {
 "cross": "the boeing company|entry level software engineer developers|el segundo ca seal beach ca",
@@ -1683,6 +1704,13 @@
 "cross": "indeed flex|product builder|austin tx",
 "first_seen": "2026-10-29T02:47:08+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:0ec07291-13ab-4c54-9e72-6cd5860c6f55": {
+"cross": "bnsf railway|product platform enterprise full stack software engineer|remote in usa",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"page": "433b0cb5-8078-81f8-9327-ed31d6d602d0",
+"score": 73,
+"score_v": 1
 },
 "SimplifyJobs:0eca49b9-0851-4500-ad80-94a7d07e4e0b": {
 "cross": "connection|product data editor|merrimack nh",
@@ -4029,6 +4057,11 @@
 "first_seen": "2026-10-13T03:09:52+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:22b5c73e-f2b5-43f6-9a0c-e1256b24d637": {
+"cross": "intetics|field data researcher|detroit mi",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:22b973b8-0ce2-4916-b454-35d5e02a38da": {
 "cross": "tiktok|applied scientist multiple teams|san jose ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -6120,6 +6153,11 @@
 "first_seen": "2026-10-23T23:57:58+00:00",
 "skip": "level/role excluded"
 },
+"SimplifyJobs:355d9661-a33b-4f3f-8622-b0e6095186b1": {
+"cross": "cybernetic labs|software engineer new grad product|sf",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:35669be8-a2d4-451a-b732-d404c89defe7": {
 "cross": "palantir|software engineer new grad query engines|london uk",
 "first_seen": "2026-10-20T06:31:47+00:00",
@@ -6410,6 +6448,11 @@
 "SimplifyJobs:38265a74-ad43-4468-bf8d-8186eac4190c": {
 "cross": "salesforce|ai builder new grad emerging talent|chicago il nyc sf",
 "first_seen": "2026-12-09T18:50:32+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:383b74fe-10b0-4768-90c1-9e8edbad8d38": {
+"cross": "dataiku|associate genai engineer|london uk paris france",
+"first_seen": "2026-12-11T17:59:35+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:38419c13-dd3d-40ef-805a-fcf465f90867": {
@@ -9821,6 +9864,13 @@
 "first_seen": "2026-10-22T17:04:05+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:57cd1391-688b-4573-80e7-d8644566e77f": {
+"cross": "zotec partners|software engineer 1|carmel in",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"page": "433b0cb5-8078-81ef-a9c2-c365503688a7",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:57f48db6-2a88-4819-a0bc-f9b3155bf926": {
 "cross": "general dynamics mission systems|operations analyst|pittsburgh pa",
 "dup": true,
@@ -12813,6 +12863,11 @@
 "first_seen": "2026-12-02T18:09:10+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:730ce06f-ec41-4a45-8e33-811f8f1aefcb": {
+"cross": "allianz|techstart associate|minneapolis mn",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:730d38da-aff4-4770-896b-533e318ef109": {
 "cross": "icf international|associate data scientist|london uk",
 "first_seen": "2026-10-13T18:09:42+00:00",
@@ -15199,6 +15254,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:87a49510-dfc0-43f6-b6ee-86bf94d12ecd": {
+"cross": "faith technologies|data solutions analyst 1|menasha wi",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:87af3741-b7cb-43fd-b696-2903c7914802": {
 "cross": "omnicom group|associate marketing science|chicago il",
 "first_seen": "2026-10-07T13:12:03+00:00",
@@ -15427,6 +15487,11 @@
 "SimplifyJobs:89561c7a-b727-412e-8723-030904cc22f3": {
 "cross": "shield ai|engineer 2 new grad simulation framework|san diego ca",
 "first_seen": "2026-11-11T07:03:59+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:8968d304-01c6-416c-88d0-482f24d4aec2": {
+"cross": "intetics|data surveyor|detroit mi",
+"first_seen": "2026-12-11T17:59:35+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:89764a12-d80e-4998-8eee-f43f08cf328b": {
@@ -16965,6 +17030,11 @@
 "cross": "project healthy minds|services researcher|la",
 "first_seen": "2026-10-28T19:03:39+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:96acdd45-7977-4350-a48d-2f45d986b9c5": {
+"cross": "argonne national laboratory|predoctoral appointee|lemont il",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:96b6092b-58e1-4305-a553-4a0f1784d9f2": {
 "cross": "the aerospace corporation|junior full stack engineer associate member of technical staff software architecture engineering and cloud computing architecture|chantilly va",
@@ -19965,6 +20035,11 @@
 "first_seen": "2026-11-28T07:35:25+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:b1d8b77b-8662-4f82-bbeb-7fde98ca7665": {
+"cross": "mott macdonald|data analyst apprentice|brighton brighton and hove uk",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:b1e25a04-c0cf-4584-9b3c-cb00a33139c3": {
 "cross": "tripadvisor|software engineer 1|oxford uk",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -20443,6 +20518,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:b64040a5-9199-473d-b358-3e1d73c5074a": {
+"cross": "medtronic|data analyst apprentice supply chain insights|watford uk",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:b65e240a-f399-4061-8610-406adb24d562": {
 "cross": "cwill|ai agent r d trainee full stack engineer bilingual mandarin|cary nc",
 "first_seen": "2026-11-19T00:15:04+00:00",
@@ -20524,6 +20604,11 @@
 "SimplifyJobs:b6d08d62-66c5-4f57-ae09-90004b734cef": {
 "cross": "moffitt cancer center|ai administrative resident|tampa fl",
 "first_seen": "2026-10-01T21:15:18+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:b6d6a66c-0152-4244-b4a4-ffc6b89822ca": {
+"cross": "cameramatics|ai graduate|austin tx",
+"first_seen": "2026-12-11T17:59:35+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:b6f8c62c-4d2c-44f5-8147-cca845fe05d3": {
@@ -20751,6 +20836,11 @@
 "SimplifyJobs:b95ba065-7516-4ce7-a50c-5c5f4b885131": {
 "cross": "thales|software engineering new grad|crawley uk",
 "first_seen": "2026-10-05T01:53:08+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:b95e2396-760a-4b26-9e70-1ae7b921ae1e": {
+"cross": "cybernetic labs|forward deployed engineer new grad|sf",
+"first_seen": "2026-12-11T17:59:35+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:b96379c9-c34a-4ef5-a898-e3414fe92d08": {
@@ -21968,6 +22058,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:c485340c-15ff-446d-bcbe-8ffba3282c76": {
+"cross": "oracle|applied scientist intern|united states",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:c48dfc27-a60d-4aab-9f9e-1775aa1a6167": {
 "cross": "relay technologies|graduate software engineer|london uk",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -22711,6 +22806,11 @@
 "first_seen": "2026-10-07T19:29:32+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:cb320029-a1ed-49fa-8e9b-a86b9b15208b": {
+"cross": "roblox|data scientist phd early career economy|san mateo ca",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:cb47437d-5c85-4979-992b-5d7c6956ca21": {
 "cross": "affirm|software engineer 1 frontend upfunnel|remote in canada",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -22724,6 +22824,11 @@
 "SimplifyJobs:cb5c29ed-d3aa-44c6-b0fc-430c82877b0e": {
 "cross": "nvidia|research scientist new grad ai for graphics and gaming|canada santa clara ca united states",
 "first_seen": "2026-10-31T05:25:06+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:cb633a9a-0529-4bc7-8a75-d92997a048eb": {
+"cross": "amazon|software development engineer apprentice|bristol uk",
+"first_seen": "2026-12-11T17:59:35+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:cb7f4a74-22dc-4d4d-9e2b-545993a511a8": {
@@ -23269,6 +23374,11 @@
 "page": "42ab0cb5-8078-81c7-b75f-ea2e6613ea90",
 "score": 73,
 "score_v": 1
+},
+"SimplifyJobs:d06243b5-a909-4aaf-8bf0-a40d1ba2f001": {
+"cross": "sword group|junior data manager geoscience|aberdeen uk",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:d062f8c0-5954-40bd-994b-4fa989145d69": {
 "cross": "huntington bancshares|technology delivery analyst elevate|columbus oh",
@@ -23939,6 +24049,13 @@
 "first_seen": "2026-11-24T06:54:21+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:d638e615-4c8a-4877-8d5d-44b08f44669d": {
+"cross": "entrust|ai software developer 1|shakopee mn",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"page": "433b0cb5-8078-8194-84af-f9f129cce5e3",
+"score": 81,
+"score_v": 1
+},
 "SimplifyJobs:d6439164-b97e-4623-bbba-3d9ff79f8665": {
 "cross": "scale ai|software engineer new grad|london uk",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -23984,6 +24101,11 @@
 "cross": "kbr|junior data engineer|chantilly va",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:d6b55ea3-86a6-430d-8f1f-59f46396d32f": {
+"cross": "bnsf railway|technology trainee|remote in usa",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:d6ba2e7d-f179-46f8-b164-3d947a449fc2": {
 "cross": "l3harris technologies|associate environmental health safety sustainability|salt lake city ut",
@@ -26835,6 +26957,11 @@
 "score": 81,
 "score_v": 1
 },
+"SimplifyJobs:efc40b13-84e1-4b49-85a4-aebe9ce63c8f": {
+"cross": "medtronic|data analyst apprentice supply chain insights|watford uk",
+"first_seen": "2026-12-11T17:59:35+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:efca454d-849f-4bbf-83da-a435a84670bb": {
 "cross": "booz allen|ai and ml engineer|chantilly va mclean va",
 "first_seen": "2026-10-02T23:13:14+00:00",
@@ -28698,8 +28825,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2101,
-"last_success": "2026-12-11T01:56:55+00:00"
+"count": 2085,
+"last_success": "2026-12-11T17:59:35+00:00"
 }
 }
 }
