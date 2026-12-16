@@ -1,48 +1,7 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-16T07:59:05+00:00",
-"pending_digest": [
-{
-"rt": "Other SWE",
-"t": "ManTech - Associate Software Engineer",
-"u": "https://mantech.avature.net/en_US/careers/JobDetail/67589"
-},
-{
-"rt": "Other SWE",
-"t": "Roblox - Frontend Software Engineer \u2013 Early Career",
-"u": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269"
-},
-{
-"rt": "Platform",
-"t": "Oracle - Core Infrastructure Engineer 2",
-"u": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352974"
-},
-{
-"rt": "Other SWE",
-"t": "Impiricus - Software Engineer",
-"u": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008"
-},
-{
-"rt": "Platform",
-"t": "Stuller - Digital Systems Engineer",
-"u": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1057276932&lang=en-US"
-},
-{
-"rt": "Full Stack",
-"t": "SpaceX - Full Stack Software Engineer (CI/CD) - CI/CD",
-"u": "https://boards.greenhouse.io/spacex/jobs/8987261002"
-},
-{
-"rt": "Other SWE",
-"t": "Nordson - Software Engineer 1",
-"u": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101"
-},
-{
-"rt": "Full Stack",
-"t": "KLA - Full Stack Software Engineer",
-"u": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649"
-}
-],
+"last_run": "2026-12-16T18:51:56+00:00",
+"pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -5304,6 +5263,11 @@
 "score": 63,
 "score_v": 1
 },
+"SimplifyJobs:2c609086-856d-43d5-8b00-c2d1d5a42a42": {
+"cross": "ramboll|graduate wind analyst|bristol uk glasgow uk",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:2c6246f2-bb9b-44f1-b71c-65864bc35eea": {
 "cross": "ge vernova|new technology introduction leader|greenville sc",
 "first_seen": "2026-10-28T00:26:34+00:00",
@@ -8205,12 +8169,22 @@
 "dup": true,
 "first_seen": "2026-10-13T03:09:52+00:00"
 },
+"SimplifyJobs:45ce6b85-d599-47a8-b2e1-84b20cd6c9bb": {
+"cross": "quantium|software engineer new grad|manchester uk",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:45efe805-86d5-4768-849b-53ab403a0c6b": {
 "cross": "assyst|full stack developer|sterling va",
 "first_seen": "2026-10-07T23:45:51+00:00",
 "page": "3f2b0cb5-8078-8136-8173-eed5a7fe4bb5",
 "score": 65,
 "score_v": 1
+},
+"SimplifyJobs:45f7fac8-2763-40a2-a763-2939a29b527e": {
+"cross": "nvidia|research scientist new grad autonomous systems and physical ai research|canada santa clara ca united states",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:45fb7aa2-917e-4763-b0d1-c66a7868058c": {
 "cross": "tsmg|ai ml data contributor data labeling content evaluation|des moines ia",
@@ -8395,6 +8369,11 @@
 "SimplifyJobs:47b95dc3-a50e-4956-855b-b8163f839175": {
 "cross": "american university|geospatial research lab assistant|washington dc",
 "first_seen": "2026-10-08T19:24:16+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:47bdc65b-c598-43db-a06e-0797a767ff76": {
+"cross": "rws|ai data quality rater|remote in usa",
+"first_seen": "2026-12-16T18:51:56+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:47d77e34-2984-4699-bd02-22284bc93581": {
@@ -8949,6 +8928,11 @@
 "cross": "microsoft|software engineering|redmond wa",
 "dup": true,
 "first_seen": "2026-11-10T03:26:45+00:00"
+},
+"SimplifyJobs:4d164ea0-d4fd-4242-9c9d-fb944b2c6a58": {
+"cross": "profiletree|entry level web developer wordpress wordpress|belfast uk",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "non-US location"
 },
 "SimplifyJobs:4d16eaba-a1fb-42c2-93dd-fd62894f764b": {
 "cross": "butler county regional transit authority|planning technician work program|hamilton oh",
@@ -10455,6 +10439,13 @@
 "cross": "nogigiddy|data annotator ai training|remote in usa",
 "first_seen": "2026-10-30T01:52:38+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:59ea5eff-97be-466a-b0d2-fa6b256c2c7c": {
+"cross": "fortinet|software engineer|santa clara ca",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"page": "438b0cb5-8078-81a0-b367-fdb950cccc43",
+"score": 48,
+"score_v": 1
 },
 "SimplifyJobs:59ea968c-caa6-409c-a2c7-e001618e44c3": {
 "cross": "harbor|junior developer finance systems|remote in canada remote in uk",
@@ -14534,6 +14525,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:7d09d6b7-8e44-4532-a634-d53d9d9c7d0d": {
+"cross": "pekin insurance|data engineer 1|pekin il",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"page": "438b0cb5-8078-81d9-9ab3-fee672ee154c",
+"score": 79,
+"score_v": 1
+},
 "SimplifyJobs:7d122472-7c21-436e-8075-77a81d147751": {
 "cross": "rws|general ai data annotator|california",
 "first_seen": "2026-10-09T23:10:31+00:00",
@@ -15229,6 +15227,11 @@
 "cross": "halliburton|senior software developer subsurface applications|calgary ab canada",
 "first_seen": "2026-10-08T23:55:12+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:82f28cf5-7044-47c8-a665-af0c3f24267b": {
+"cross": "analytical mechanics associates|data analyst|indiana",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:82fb089b-e0cb-414d-9953-9f5d35538486": {
 "cross": "nvidia|c software engineer new grad infrastructure tools|santa clara ca",
@@ -21767,6 +21770,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
 },
+"SimplifyJobs:bb1b5428-f0ef-4b5c-af37-6b28e35d359c": {
+"cross": "amazon|software development engineer apprentice|edinburgh uk",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:bb1d8fbf-e1cb-4230-adab-e5e5eb2ffd1d": {
 "cross": "fortinet|software developer|burnaby bc canada",
 "first_seen": "2026-10-04T12:14:46+00:00",
@@ -22089,6 +22097,11 @@
 "SimplifyJobs:be298fbc-4563-4946-a4d7-ed14bdc367ac": {
 "cross": "omnicom group|data science analyst|toronto on canada",
 "first_seen": "2026-10-01T21:15:18+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:be33c898-6bad-4b60-9389-b888151756b1": {
+"cross": "rws|search engine evaluator french canada|remote in canada",
+"first_seen": "2026-12-16T18:51:56+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:be3d4ee8-4dc8-4c20-bae9-49826174e869": {
@@ -25980,6 +25993,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:dfb941bb-b0b4-483c-a1ac-2db2795db7ab": {
+"cross": "quantium|graduate data engineer|manchester uk",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:dfbe8213-3151-43f1-b442-666289345c47": {
 "cross": "dellfor technologies|entry level net developer|rockford il",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -28964,6 +28982,11 @@
 "first_seen": "2026-10-27T10:25:24+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:f9312a0b-8dec-4b60-b4e9-467486655fbb": {
+"cross": "barclays|customer and digital data science new grad|glasgow uk",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:f93ea1b6-d63f-4659-ab0e-a15aeabb6ed8": {
 "cross": "iowa state university|software developer 1|ames ia",
 "dup": true,
@@ -29727,6 +29750,11 @@
 "score": 73,
 "score_v": 1
 },
+"SimplifyJobs:ffa82756-59d4-4422-934d-9f7394a204a7": {
+"cross": "quantium|graduate data ai analyst|london uk",
+"first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:ffb56402-7fe4-431b-92b9-1df914f66737": {
 "cross": "ample insight|data administrator|toronto on canada",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -29777,8 +29805,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2087,
-"last_success": "2026-12-16T07:59:05+00:00"
+"count": 2080,
+"last_success": "2026-12-16T18:51:56+00:00"
 }
 }
 }
