@@ -1,7 +1,18 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-17T14:34:53+00:00",
-"pending_digest": [],
+"last_run": "2026-12-17T19:17:04+00:00",
+"pending_digest": [
+{
+"rt": "Other SWE",
+"t": "Gauntlet Networks - Software Engineer \u2013 Early Career",
+"u": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply"
+},
+{
+"rt": "Other SWE",
+"t": "Northrop Grumman - Associate Simulation Software Engineer / Simulation Software Engineer",
+"u": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10238808"
+}
+],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -1816,6 +1827,11 @@
 "score": 73,
 "score_v": 1
 },
+"SimplifyJobs:0f218955-3e65-4ff7-9086-9d8917850168": {
+"cross": "genentech|machine learning scientist frontier research ai for drug discovery|nyc",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:0f2e35aa-7623-4bce-a1f9-7cfb67397735": {
 "cross": "abbvie|associate data engineer 1|mettawa il",
 "first_seen": "2026-12-04T10:13:06+00:00",
@@ -2648,6 +2664,11 @@
 "cross": "zoro|full stack software developer|buffalo grove il chicago il",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:16881d9c-245e-417a-a55e-7240306b2f3b": {
+"cross": "integrity|data analyst 1|orange ca",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:169846aa-cf8c-463a-9721-b9826b79a129": {
 "cross": "amazon|software development engineer early career amazon dedicated cloud adc|arlington county arlington va denver co herndon va jessup md seattle wa",
@@ -11621,6 +11642,11 @@
 "first_seen": "2026-12-03T19:55:51+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:62d49226-0c5c-4ab5-857d-c5e7ff831bfd": {
+"cross": "adobe|research scientist new grad|san jose ca",
+"dup": true,
+"first_seen": "2026-12-17T19:17:04+00:00"
+},
 "SimplifyJobs:62da524e-ffa4-4bcd-a604-fcc071409fb5": {
 "cross": "taxrise|junior software developer|irvine ca",
 "first_seen": "2026-10-06T23:45:08+00:00",
@@ -13934,6 +13960,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:76fa624a-2b6a-498f-97a9-93961a5be77a": {
+"cross": "sherwin williams|associate full stack application developer industrial automation|cleveland oh",
+"dup": true,
+"first_seen": "2026-12-17T19:17:04+00:00"
+},
 "SimplifyJobs:771e1194-9d69-4e19-bc5a-aee8bfe0227f": {
 "cross": "coherent|data analyst project management support|budd lake mt olive nj",
 "first_seen": "2026-10-30T01:52:38+00:00",
@@ -15244,6 +15275,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:81fd4aa4-8dc3-46fd-986a-9b247deedee5": {
+"cross": "gauntlet networks|software engineer early career|la nyc remote in canada remote in usa sf",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"page": "439b0cb5-8078-8198-a53c-ea59d7e1e8c3",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:820a36bc-a4b9-4755-9d3b-32bf83d00c95": {
 "cross": "intercontinental exchange|analyst market data|atlanta ga",
 "first_seen": "2026-12-05T18:55:27+00:00",
@@ -15338,6 +15376,11 @@
 "SimplifyJobs:82f28cf5-7044-47c8-a665-af0c3f24267b": {
 "cross": "analytical mechanics associates|data analyst|indiana",
 "first_seen": "2026-12-16T18:51:56+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:82f604a5-b6df-4854-83c7-af85e10f402c": {
+"cross": "micron technology|ai engineer new grad|boise id",
+"first_seen": "2026-12-17T19:17:04+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:82fb089b-e0cb-414d-9953-9f5d35538486": {
@@ -15494,6 +15537,11 @@
 "cross": "rtx|conversion software engineer 1|richardson tx",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:84229004-513c-418a-bba8-436867b3384f": {
+"cross": "abc fitness|data conversion analyst|remote in usa",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:8424cf57-59e0-4e01-ba2f-a6ee0275c999": {
 "cross": "tiktok|research engineer graduate agentic arch phd|seattle wa",
@@ -19021,6 +19069,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:a13cbb72-8a90-4b24-83d8-1896547d8948": {
+"cross": "northrop grumman|associate simulation software engineer simulation software engineer|melbourne fl oklahoma city ok",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"page": "439b0cb5-8078-81ad-9fd5-c16be5ee2b93",
+"score": 33,
+"score_v": 1
+},
 "SimplifyJobs:a159ba3b-1040-4e1b-93c3-7b9c8436d402": {
 "cross": "palo alto networks|software engineer|california",
 "dup": true,
@@ -20831,6 +20886,11 @@
 "score": 50,
 "score_v": 1
 },
+"SimplifyJobs:b1569ae8-31d5-4b6a-bc63-578b965b0c21": {
+"cross": "ge aerospace|data analytics and applied statistics lead engineer|cheltenham uk",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:b15bda97-3dbd-4bc1-9d38-aa221e62739e": {
 "cross": "illumio|senior full stack engineer|sunnyvale ca",
 "first_seen": "2026-10-04T12:14:46+00:00",
@@ -21209,6 +21269,11 @@
 "cross": "google|software engineer early career multiple teams|atlanta ga austin tx durham nc kirkland wa la madison wi mountain view ca nyc raleigh nc san bruno ca seattle wa sunnyvale ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:b463d306-3143-401c-9527-b7361d2f0e2f": {
+"cross": "weekday ai|generalist ai trainer visual evaluator|remote in usa",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:b474b399-bc4e-4fed-a690-7c62e696ab51": {
 "cross": "tiktok|machine learning engineer graduate global e commerce recommendation search|seattle wa",
@@ -26354,6 +26419,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:e0d0e400-6440-40b4-b3b1-4965dc952828": {
+"cross": "clear|data engineer 1|nyc",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:e0e4d07c-dee6-46ad-baa2-58b515288916": {
 "cross": "wawa|customer service associate|lake worth beach fl",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -28368,6 +28438,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:f1b1c661-0809-4889-88e9-c4621b017968": {
+"cross": "booz allen|ai ml engineer|arlington county arlington va",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:f1ba0289-d24f-4662-94ca-892ed2c86b56": {
 "cross": "calyx containers|junior software developer print packaging|west valley city ut",
 "first_seen": "2026-11-23T02:33:56+00:00",
@@ -29468,6 +29543,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
 },
+"SimplifyJobs:fb25f8b1-3b94-4b75-8ef4-751f41c590dd": {
+"cross": "university of texas at austin|student data analyst|austin tx",
+"first_seen": "2026-12-17T19:17:04+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:fb29fcfc-780f-4938-b6c8-9d73ba45b207": {
 "cross": "rtx|leadership development program engineering software discipline|arlington county arlington va",
 "first_seen": "2026-11-03T17:44:17+00:00",
@@ -30061,8 +30141,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2075,
-"last_success": "2026-12-17T14:34:53+00:00"
+"count": 2085,
+"last_success": "2026-12-17T19:17:04+00:00"
 }
 }
 }
