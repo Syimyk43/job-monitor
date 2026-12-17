@@ -1,7 +1,13 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-17T00:52:51+00:00",
-"pending_digest": [],
+"last_run": "2026-12-17T07:08:20+00:00",
+"pending_digest": [
+{
+"rt": "Data Engineering",
+"t": "CoorsTek - Data Engineer 1",
+"u": "https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845"
+}
+],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -739,6 +745,11 @@
 "page": "3ffb0cb5-8078-81a6-aa88-e82dadb36c9f",
 "score": 49,
 "score_v": 1
+},
+"SimplifyJobs:061a5864-d312-4108-9c2f-d286f7ded3dd": {
+"cross": "oddball|front end accessibility engineer|remote in usa",
+"first_seen": "2026-12-17T07:08:20+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:061af54f-dfd8-4cd1-a5a0-ebc1f12eb635": {
 "cross": "lila sciences|ml scientist retrieval rag for scientific literature|cambridge ma sf",
@@ -23720,6 +23731,11 @@
 "dup": true,
 "first_seen": "2026-10-31T11:09:37+00:00"
 },
+"SimplifyJobs:cba63735-27af-40ab-8a8c-5a3d0ee7f03b": {
+"cross": "apple|ai ml resident machine learning research|sf",
+"first_seen": "2026-12-17T07:08:20+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:cbbb7f51-7564-48f8-93c7-f822d8b5a568": {
 "cross": "space tango|software engineer level 1 2 or 3|lexington ky",
 "first_seen": "2026-10-14T01:51:09+00:00",
@@ -24419,6 +24435,11 @@
 "SimplifyJobs:d191437a-ab07-419f-a891-554385b37451": {
 "cross": "match group|ai product engineer|vancouver bc canada",
 "first_seen": "2026-10-01T21:15:18+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:d1b126ad-0a68-4630-a389-d0341e506542": {
+"cross": "apple|ai and machine learning resident siri speech|cupertino ca",
+"first_seen": "2026-12-17T07:08:20+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:d1b5651a-a709-4397-98d6-3a1bd58df7fd": {
@@ -28770,6 +28791,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:f581cd60-2d68-40a0-b174-c6090e5ea7cb": {
+"cross": "coorstek|data engineer 1|golden co",
+"first_seen": "2026-12-17T07:08:20+00:00",
+"page": "439b0cb5-8078-811b-92fe-e9d03c36ef64",
+"score": 79,
+"score_v": 1
+},
 "SimplifyJobs:f5849d4c-d690-4d3a-95c8-768b874ff26e": {
 "cross": "trm labs|product engineer|la",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -29945,8 +29973,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2079,
-"last_success": "2026-12-17T00:52:51+00:00"
+"count": 2077,
+"last_success": "2026-12-17T07:08:20+00:00"
 }
 }
 }
