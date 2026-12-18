@@ -1,7 +1,13 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-18T02:07:37+00:00",
-"pending_digest": [],
+"last_run": "2026-12-18T08:42:20+00:00",
+"pending_digest": [
+{
+"rt": "Other SWE",
+"t": "NVIDIA - Developer Technology Engineer New Grad - AI",
+"u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
+}
+],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -1029,6 +1035,11 @@
 "cross": "shield ai|engineer 2 new grad multiple teams|washington dc",
 "first_seen": "2026-11-09T01:55:17+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:07f5953b-5a2f-446a-8d8a-2bb62b6f47ad": {
+"cross": "nutanix|senior member of technical staff|vancouver bc canada",
+"first_seen": "2026-12-18T08:42:20+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:0806705f-44b1-4c91-a264-9d64f360e6b8": {
 "cross": "lattice semiconductor|junior bmc firmware engineer|duluth ga",
@@ -4596,6 +4607,11 @@
 "first_seen": "2026-11-14T09:20:53+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:258c75b6-5887-4ae3-a852-6172ab1ff52b": {
+"cross": "good apple|data analyst|nyc",
+"first_seen": "2026-12-18T08:42:20+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:25a32dd8-22bd-4f7d-be0d-b34c848ce2d1": {
 "cross": "cloudfactory|video data capture technician|tulsa ok",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -7182,6 +7198,11 @@
 "first_seen": "2026-10-06T14:07:50+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:3cae020e-5d8b-4b14-a4f7-64ce3f29433c": {
+"cross": "spacex|ai tutor maltese|remote in uk",
+"first_seen": "2026-12-18T08:42:20+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:3cb57587-6165-46e6-a74b-7f7c4db8c584": {
 "cross": "hewlett packard enterprise|embedded software developer|chippewa falls wi fort collins co spring tx",
 "first_seen": "2026-11-28T07:35:25+00:00",
@@ -9311,6 +9332,11 @@
 "cross": "continuum resource network|robot operator|sf",
 "first_seen": "2026-10-30T01:52:38+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:4f326c9c-6ba6-49ce-8255-2d9903e43c84": {
+"cross": "instalily|software engineer 1|toronto on canada",
+"first_seen": "2026-12-18T08:42:20+00:00",
+"skip": "non-US location"
 },
 "SimplifyJobs:4f3bddc6-477e-4fa8-aafc-7c37712f3a05": {
 "cross": "astranis|software developer network software associate|sf",
@@ -17714,6 +17740,13 @@
 "first_seen": "2026-11-13T00:10:45+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:9548272f-11ce-4e09-908a-bad97f0ca3ff": {
+"cross": "nvidia|developer technology engineer new grad ai|austin tx boulder co durham nc redmond wa salt lake city ut santa clara ca",
+"first_seen": "2026-12-18T08:42:20+00:00",
+"page": "43ab0cb5-8078-81dd-8882-da42e7c29806",
+"score": 81,
+"score_v": 1
+},
 "SimplifyJobs:95601a0e-301f-44c7-bc2c-49694ad34817": {
 "cross": "prime healthcare|business analyst 1|ontario ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -20913,6 +20946,11 @@
 "page": "3efb0cb5-8078-8146-b875-ffe63e09740e",
 "score": 48,
 "score_v": 1
+},
+"SimplifyJobs:b0d011aa-b8d5-43d0-ae2c-258af6315942": {
+"cross": "adaptive security|data annotation analyst|nyc",
+"first_seen": "2026-12-18T08:42:20+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:b0f48ab2-fa93-4288-9a16-412d0dfbc180": {
 "cross": "leidos|junior software engineer|bethesda md",
@@ -26199,6 +26237,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
 },
+"SimplifyJobs:dde986b3-1ce2-47ed-99db-4aaa53aeddcc": {
+"cross": "spacex|ai tutor maltese|remote in usa",
+"first_seen": "2026-12-18T08:42:20+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:dded86a2-82a8-45c0-ab88-4790e86fecfa": {
 "cross": "kbr|sto analyst special technical operations|springfield va",
 "first_seen": "2026-10-04T12:14:46+00:00",
@@ -30279,8 +30322,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2100,
-"last_success": "2026-12-18T02:07:37+00:00"
+"count": 2090,
+"last_success": "2026-12-18T08:42:20+00:00"
 }
 }
 }
