@@ -1,11 +1,16 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-18T08:42:20+00:00",
+"last_run": "2026-12-18T15:42:19+00:00",
 "pending_digest": [
 {
 "rt": "Other SWE",
 "t": "NVIDIA - Developer Technology Engineer New Grad - AI",
 "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
+},
+{
+"rt": "Other SWE",
+"t": "SAIC - Software Engineer",
+"u": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073"
 }
 ],
 "seen": {
@@ -144,6 +149,11 @@
 "page": "41cb0cb5-8078-81b6-a425-ca4adb8c45a3",
 "score": 73,
 "score_v": 1
+},
+"SimplifyJobs:0112e571-6500-4aa8-b0c3-ce2bcdd18ffd": {
+"cross": "computational physics|research scientist|washington dc",
+"first_seen": "2026-12-18T15:42:19+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:011b0d29-c1d9-49e7-b6f2-74ed78ae4880": {
 "cross": "fsp|graduate data consultant|glasgow uk reading uk",
@@ -2044,6 +2054,11 @@
 "page": "40cb0cb5-8078-81e4-9a1f-c760cb008fb5",
 "score": 79,
 "score_v": 1
+},
+"SimplifyJobs:10c4872c-1d1c-4451-b4dc-415fd467c7ff": {
+"cross": "doordash|applied scientist new grad experimentation|california nyc sf seattle wa",
+"first_seen": "2026-12-18T15:42:19+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:10dc0728-ebb9-4b22-b529-89f376b30e93": {
 "cross": "citylogix|field data collections technician|atlanta ga bellevue wa seattle wa",
@@ -8300,6 +8315,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:46147a61-569a-4cbb-8c07-58382ac745c0": {
+"cross": "o reilly auto parts|electronic catalog technician|phoenix az",
+"first_seen": "2026-12-18T15:42:19+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:46147fdd-7fda-4c72-b739-309c869a3093": {
 "cross": "tiktok|machine learning engineer graduate multiple teams|san jose ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -10189,6 +10209,11 @@
 "cross": "harris computer|associate software engineer rpg|tennessee",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "non-US location"
+},
+"SimplifyJobs:56a3af2c-ffd0-4267-844e-96bf59813191": {
+"cross": "harwood international|ai business solutions analyst|dallas tx",
+"first_seen": "2026-12-18T15:42:19+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:56bc590e-3ded-4a5e-a2a2-b872fdfaf778": {
 "cross": "ford motor company|accounting technology analyst|dearborn mi",
@@ -19797,6 +19822,11 @@
 "dup": true,
 "first_seen": "2026-12-14T23:22:56+00:00"
 },
+"SimplifyJobs:a6e3d812-ee54-450b-a553-9493cc3e892f": {
+"cross": "grayce|graduate data consultant early careers data|united kingdom",
+"first_seen": "2026-12-18T15:42:19+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:a6e5a64c-570c-4fca-8cc5-0898c9615be4": {
 "cross": "fellow|software engineer new grad|ottawa on canada",
 "first_seen": "2026-10-28T13:28:31+00:00",
@@ -22214,6 +22244,11 @@
 "first_seen": "2026-11-21T03:54:03+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:bb55aa15-90d7-497a-83d8-fddc9ff59c54": {
+"cross": "infleqtion|quantum software engineer compiler control systems|chicago il",
+"dup": true,
+"first_seen": "2026-12-18T15:42:19+00:00"
+},
 "SimplifyJobs:bb606683-d0a7-4560-b7cd-e9d06048c78a": {
 "cross": "tiktok|software engineer graduate multiple teams|seattle wa",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -24433,6 +24468,13 @@
 "cross": "integration innovation i3|data analyst junior associate|huntsville al orlando fl",
 "first_seen": "2026-10-31T11:09:37+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:cf7aed1a-b2ca-4cc5-9d23-d6747ed65eaf": {
+"cross": "saic|software engineer|chantilly va",
+"first_seen": "2026-12-18T15:42:19+00:00",
+"page": "43ab0cb5-8078-8189-a719-cb6027843aa7",
+"score": 38,
+"score_v": 1
 },
 "SimplifyJobs:cf7fc611-231d-4e4a-83b3-64dd553c3dad": {
 "cross": "dentsu|analyst media effectiveness|toronto on canada",
@@ -30322,8 +30364,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2090,
-"last_success": "2026-12-18T08:42:20+00:00"
+"count": 2062,
+"last_success": "2026-12-18T15:42:19+00:00"
 }
 }
 }
