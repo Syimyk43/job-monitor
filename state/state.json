@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-18T20:27:51+00:00",
+"last_run": "2026-12-18T23:51:44+00:00",
 "pending_digest": [
 {
 "rt": "Other SWE",
@@ -4233,6 +4233,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:225c22df-3a83-4e1c-b45a-267e63f7f51c": {
+"cross": "fortegra|junior data analyst|jacksonville fl",
+"first_seen": "2026-12-18T23:51:44+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:225e2ae1-b489-4254-a690-889ce1a7578b": {
 "cross": "aptiv|rtos development engineer|walnut creek ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -5982,6 +5987,11 @@
 "cross": "johnson johnson|postdoctoral scientist multimodal representation learning for predictive biology|beerse belgium cambridge ma madrid spain spring house pa",
 "first_seen": "2026-12-02T18:09:10+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:311a9a70-671d-44bf-9890-9e6d4b163d4c": {
+"cross": "mastercard|software engineer 1|o fallon mo",
+"dup": true,
+"first_seen": "2026-12-18T23:51:44+00:00"
 },
 "SimplifyJobs:312b7b27-dc1b-4ccc-a582-f20be014c2e9": {
 "cross": "amazon|software development engineer prime video personalization discovery|seattle wa",
@@ -9506,6 +9516,11 @@
 "SimplifyJobs:5007661b-0a06-4e51-948f-229c882124ea": {
 "cross": "nordstrom|engineer 1 pos|seattle wa",
 "first_seen": "2026-10-26T23:49:49+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:50163875-710f-4175-b51e-5913f6b1a425": {
+"cross": "axios|revenue analyst|washington dc",
+"first_seen": "2026-12-18T23:51:44+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:50363c94-1c17-4034-909d-b4b47a67fe3f": {
@@ -19280,6 +19295,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:a12775f1-ae29-4ca7-8df8-242bdced05c3": {
+"cross": "anthropic|associate applied ai rotational program|sf",
+"first_seen": "2026-12-18T23:51:44+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:a13cbb72-8a90-4b24-83d8-1896547d8948": {
 "cross": "northrop grumman|associate simulation software engineer simulation software engineer|melbourne fl oklahoma city ok",
 "first_seen": "2026-12-17T19:17:04+00:00",
@@ -21196,6 +21216,11 @@
 "first_seen": "2026-12-03T19:55:51+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:b1f86466-3e2a-448d-9441-6e301d041d60": {
+"cross": "aggreko|graduate data engineer|glasgow uk",
+"first_seen": "2026-12-18T23:51:44+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:b1fd26e3-db3d-4f5c-8677-163fd6d481c6": {
 "cross": "microsoft|software engineer|redmond wa",
 "dup": true,
@@ -22702,6 +22727,11 @@
 "SimplifyJobs:beb3809f-7e70-4921-8048-c14921c4ba78": {
 "cross": "amazon|software development engineer prime video personalization discovery|nyc seattle wa sunnyvale ca",
 "first_seen": "2026-10-23T07:22:38+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:bec609da-553d-44eb-86bf-8d2ed96264de": {
+"cross": "tesla|data collection operator optimus|houston tx",
+"first_seen": "2026-12-18T23:51:44+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:bed7436e-6c48-4818-a11a-c314cfbf6574": {
@@ -30076,6 +30106,11 @@
 "first_seen": "2026-10-13T23:05:17+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:fcd7befa-f388-4a15-8ba4-b9f73d4b7319": {
+"cross": "btig|software developer artificial intelligence|london uk",
+"first_seen": "2026-12-18T23:51:44+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:fcd88c67-d6d6-41a6-9f32-1b0db5954dd6": {
 "cross": "salesforce|software engineer new grad|dallas tx indianapolis in",
 "first_seen": "2026-10-29T16:51:51+00:00",
@@ -30470,8 +30505,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2065,
-"last_success": "2026-12-18T20:27:51+00:00"
+"count": 2061,
+"last_success": "2026-12-18T23:51:44+00:00"
 }
 }
 }
