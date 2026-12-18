@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-18T15:42:19+00:00",
+"last_run": "2026-12-18T20:27:51+00:00",
 "pending_digest": [
 {
 "rt": "Other SWE",
@@ -11,6 +11,16 @@
 "rt": "Other SWE",
 "t": "SAIC - Software Engineer",
 "u": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620073"
+},
+{
+"rt": "Other SWE",
+"t": "Jack Henry - Software Engineer",
+"u": "https://jackhenry.avature.net/careers/JobDetail/17794"
+},
+{
+"rt": "Data Engineering",
+"t": "Procter & Gamble - Data Engineer",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Engineer_R000165031"
 }
 ],
 "seen": {
@@ -1908,6 +1918,11 @@
 "first_seen": "2026-10-29T16:51:51+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:0f779852-50d8-443a-920f-c846effd5992": {
+"cross": "inferact|member of technical staff post training infrastructure|remote in usa sf",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:0f83b6e4-bb95-4ef8-a66c-7d8160b60226": {
 "cross": "cis secure|modeling and simulation analyst|aberdeen proving ground md",
 "first_seen": "2026-12-11T01:56:55+00:00",
@@ -3512,6 +3527,11 @@
 "SimplifyJobs:1d6dcd17-203c-4cd4-a427-10d6d183aae8": {
 "cross": "acushnet holdings|data analyst|st ives st ives uk",
 "first_seen": "2026-10-02T01:03:47+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:1d71b87e-8aa8-479a-8a4c-0dc1f66f875f": {
+"cross": "scotiabank|associate ai engineer|dallas tx",
+"first_seen": "2026-12-18T20:27:51+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:1d7d6985-791b-4b60-be34-7ca3806aacba": {
@@ -5182,6 +5202,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:2b4b42dd-369d-484b-9fda-6da9cce543e3": {
+"cross": "wme express|vehicle robotics data collection operator|san carlos ca",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:2b5665cf-ffeb-4c91-adce-7d9357641676": {
 "cross": "amazon|software development engineer 1 early career annapurna labs|austin tx cupertino ca nyc seattle wa",
 "first_seen": "2026-10-23T07:22:38+00:00",
@@ -5379,6 +5404,13 @@
 "cross": "applovin|data scientist analytics|palo alto ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:2c6ebb74-af21-4b8c-873d-315033101b39": {
+"cross": "jack henry|software engineer|allen tx birmingham al cedar falls ia charlotte nc louisville ky monett mo overland park ks springfield mo",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"page": "43ab0cb5-8078-810f-8bfa-c35f9e4e1d93",
+"score": 63,
+"score_v": 1
 },
 "SimplifyJobs:2c715da0-fadf-4c6d-870a-68fb4e8f0eee": {
 "cross": "cadence design systems|software engineer 2|burlington on canada",
@@ -7509,6 +7541,11 @@
 "first_seen": "2026-11-28T07:35:25+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:3f2fd482-75b3-4a39-b1b8-d7e3568107e5": {
+"cross": "amazon|software development engineer early career robotics|toronto on canada",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:3f4f0a33-7d23-4062-ad6b-47a6d5194539": {
 "cross": "koch industries|ai solutions engineer|lisle il rochester hills mi",
 "first_seen": "2026-10-03T02:17:37+00:00",
@@ -7943,6 +7980,11 @@
 "page": "437b0cb5-8078-813d-97e1-eca1379980ad",
 "score": 66,
 "score_v": 1
+},
+"SimplifyJobs:4328c9b6-6b3b-4e1f-a8e7-79765391ce26": {
+"cross": "royal bank of canada|applied ai scientist investment analytics|toronto on canada",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:43339d05-bf89-462e-9cbd-fb089126366b": {
 "cross": "tesla|data statistician|fremont ca",
@@ -10392,6 +10434,13 @@
 "cross": "aecom|entry level environmental statistician|grand rapids mi novi mi",
 "first_seen": "2026-10-23T17:50:42+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:5898baf4-dbc2-444f-8c91-bfe4d5a6d57b": {
+"cross": "procter gamble|data engineer|cincinnati oh",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"page": "43ab0cb5-8078-81ac-a36b-ea5620f8d0f8",
+"score": 69,
+"score_v": 1
 },
 "SimplifyJobs:589eaec6-f27f-4183-ba90-c5396f9c5795": {
 "cross": "blue matter|associate associate consultant analytics|south sf",
@@ -14737,6 +14786,11 @@
 "dup": true,
 "first_seen": "2026-10-30T01:52:38+00:00"
 },
+"SimplifyJobs:7cf39dca-4da5-4076-93e9-afea6cc3271c": {
+"cross": "johnson controls|nextgen software engineer|milwaukee wi westford ma",
+"dup": true,
+"first_seen": "2026-12-18T20:27:51+00:00"
+},
 "SimplifyJobs:7cf90be5-721e-4501-ae56-97684360dd1c": {
 "cross": "tiktok|frontend software engineer graduate global crm|san jose ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -14855,6 +14909,11 @@
 "cross": "book of the month|associate product engineer|nyc",
 "dup": true,
 "first_seen": "2026-10-17T00:21:11+00:00"
+},
+"SimplifyJobs:7e0fe723-4a3d-4645-ab4e-ac1c5c10b787": {
+"cross": "ppl|data analyst|bristol uk london uk manchester uk",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:7e134007-3fa8-4732-84ca-e7119c8f4116": {
 "cross": "palantir|software engineer new grad|denver co",
@@ -15090,6 +15149,11 @@
 "page": "405b0cb5-8078-81f7-8896-e4eb4afab121",
 "score": 73,
 "score_v": 1
+},
+"SimplifyJobs:7fb641c7-7c13-4db8-87e8-0fce73ae9aea": {
+"cross": "trafigura|associate forward deployed engineer|houston tx",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:7fb9aa73-1ca4-4a59-ad4b-ba596049f1ce": {
 "cross": "blenheim chalcot|graduate data engineer|london uk",
@@ -18595,6 +18659,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:9bd86190-1653-4c75-83ba-0dfb4cc972d5": {
+"cross": "legal general|asset management data programme apprentice|cardiff uk",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:9bd996c7-37aa-436a-b394-85ec16b51869": {
 "cross": "critical response group|field mapping associate|east lansing mi",
 "first_seen": "2026-10-07T13:12:03+00:00",
@@ -18967,6 +19036,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:9f31cf95-c8b7-4bd3-94cc-6cd739a03b27": {
+"cross": "trafigura|associate forward deployed engineer|london uk",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:9f3702b3-a0cf-4dc4-b67b-7435571d1648": {
 "cross": "9to9 software solutions|entry level net developer|louisville co",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -19237,6 +19311,11 @@
 "cross": "rtx|intern conversion systems engineer 1|cedar rapids ia",
 "first_seen": "2026-10-23T17:50:42+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:a16aeb69-9dde-4701-add6-37d32a7737fa": {
+"cross": "harvard university|strategic analytics fellow|cambridge ma",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:a1751c17-9d64-4bdd-b1f4-3be9eafed502": {
 "cross": "allegiant air|pricing analyst 1|las vegas nv",
@@ -20701,6 +20780,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:ae9dd466-2e6b-4902-a67b-c2ff7e7b75c4": {
+"cross": "bny|associate full stack engineer|jersey city nj",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"page": "43ab0cb5-8078-813a-9814-e7f7dd696644",
+"score": 75,
+"score_v": 1
+},
 "SimplifyJobs:aeab73a2-30a9-4a0b-a25d-d708a9901f29": {
 "cross": "niantic spatial|ai engineer computer vision|sf",
 "first_seen": "2026-10-08T05:52:46+00:00",
@@ -20773,6 +20859,11 @@
 "SimplifyJobs:af52521c-5483-4db1-958c-7dd4c6f19cd8": {
 "cross": "tiktok|machine learning engineer graduate e commerce recommendation live|seattle wa",
 "first_seen": "2026-10-01T21:15:18+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:af5c1eb0-74a2-4403-900b-1d958a42a958": {
+"cross": "sharkninja|applied ai analytics new grad|london uk",
+"first_seen": "2026-12-18T20:27:51+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:af5e4287-c8ea-4afa-8bfb-ae0b8790b7ba": {
@@ -24964,6 +25055,11 @@
 "score": 63,
 "score_v": 1
 },
+"SimplifyJobs:d31ecdc9-7b95-47ca-b2b0-be65fe847a81": {
+"cross": "dell technologies|applied data scientist user insights|austin tx",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:d32f26d3-d5b3-4f75-9cb2-9e1885d4bdec": {
 "cross": "trinzic|entry level software engineer flight software and computer vision|mountain view ca",
 "first_seen": "2026-12-12T09:25:05+00:00",
@@ -26637,6 +26733,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:e10641b6-2287-447f-873a-9d249492cc1b": {
+"cross": "rosendin|pursuits data analyst|anaheim ca pflugerville tx sterling va",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:e10abe22-d86c-4013-8837-85549f42804d": {
 "cross": "honeywell|materials management analyst 2 sap s 4hana|bracknell uk",
 "first_seen": "2026-10-23T17:50:42+00:00",
@@ -27941,6 +28042,11 @@
 "cross": "microsoft|software engineer|redmond wa",
 "dup": true,
 "first_seen": "2026-11-05T07:18:36+00:00"
+},
+"SimplifyJobs:ec5e5522-4391-422f-ba9c-5cb0a8c0c8d8": {
+"cross": "mda space|geospatial solution operator|barcelona spain milan metropolitan city of milan italy spain vancouver bc canada vicenza italy",
+"first_seen": "2026-12-18T20:27:51+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:ec63f9af-9d7b-4d83-859f-b199f9f3c0ac": {
 "cross": "appodeal|junior software engineer|parkland fl",
@@ -30364,8 +30470,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2062,
-"last_success": "2026-12-18T15:42:19+00:00"
+"count": 2065,
+"last_success": "2026-12-18T20:27:51+00:00"
 }
 }
 }
