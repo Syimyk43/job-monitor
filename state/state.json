@@ -1,7 +1,28 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-21T07:48:55+00:00",
-"pending_digest": [],
+"last_run": "2026-12-21T17:50:17+00:00",
+"pending_digest": [
+{
+"rt": "Other SWE",
+"t": "ION Group - Software Developer - 2027 Leadership Development Program",
+"u": "https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98/apply"
+},
+{
+"rt": "Other SWE",
+"t": "Texas A&M University - College Station - Software Applications Developer 1",
+"u": "https://tamus.wd1.myworkdayjobs.com/TAMU_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2"
+},
+{
+"rt": "Other SWE",
+"t": "Texas A&M University System - Software Applications Developer 1",
+"u": "https://tamus.wd1.myworkdayjobs.com/System-wide_External/job/College-Station-TX/Software-Applications-Developer-I_R-099752-1"
+},
+{
+"rt": "Other SWE",
+"t": "RTX - Software Engineer New Grad",
+"u": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343"
+}
+],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -1334,6 +1355,11 @@
 "page": "3fcb0cb5-8078-818d-830f-f04c0ffe1846",
 "score": 63,
 "score_v": 1
+},
+"SimplifyJobs:0a350e83-bc6d-463e-9cc2-e211ddcfbd9b": {
+"cross": "lilly usa|associate director digital data lead|houston tx",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:0a4c13d6-db35-49a3-a020-094c0740dc24": {
 "cross": "amentum|entry level software engineer|dahlgren va",
@@ -5251,6 +5277,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:2b8c7ebd-3a5d-46d9-a21c-a9475ffbb3e9": {
+"cross": "elliott davis|associate data engineer|charleston sc charlotte nc chattanooga tn columbia sc greenville sc nashville tn raleigh nc remote in usa",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"page": "43db0cb5-8078-81ac-bd13-fd81b491479c",
+"score": 79,
+"score_v": 1
+},
 "SimplifyJobs:2b921c8d-5e0c-45b8-88c6-86837e0ca995": {
 "cross": "aecom|assistant project information specialist|leeds uk",
 "first_seen": "2026-12-03T19:55:51+00:00",
@@ -6227,6 +6260,13 @@
 "first_seen": "2026-12-02T18:09:10+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:3323951e-d978-4459-9d3a-ffce6f866d39": {
+"cross": "ion group|software developer 2027 leadership development program|uniondale ny",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"page": "43db0cb5-8078-8167-a6c2-fce2c92b6c34",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:3324c38d-2c19-4543-8c89-6ef21da639f6": {
 "cross": "socotec uk ireland|gis engineer|derby uk hessle uk",
 "first_seen": "2026-12-15T16:59:53+00:00",
@@ -6578,6 +6618,11 @@
 "cross": "textnow|software developer android|sf",
 "first_seen": "2026-10-29T02:47:08+00:00",
 "skip": "non-US location"
+},
+"SimplifyJobs:36120c22-081a-421b-932b-b6b8ec80501a": {
+"cross": "greenwood village south|data engineering associate|des moines ia",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:36340c4d-5f81-4c62-876c-3159e88b62c3": {
 "cross": "nexthop ai|software engineer new grad|burnaby bc canada",
@@ -10034,6 +10079,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
 },
+"SimplifyJobs:543b0d2b-5053-41c6-b370-5165047f095c": {
+"cross": "weekday ai|associate forward deployed engineer|remote in usa",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:5443fedc-d890-4929-9ace-e2ce40d1b5a6": {
 "cross": "shield ai|engineer 1 new grad software autonomous pilot integration|washington dc",
 "first_seen": "2026-11-09T01:55:17+00:00",
@@ -12689,6 +12739,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:6a929931-45d9-4c1d-b83e-150f53ac7af2": {
+"cross": "state of georgia|data engineer 1|atlanta ga",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"page": "43db0cb5-8078-81bf-9427-c0ca0877af74",
+"score": 79,
+"score_v": 1
+},
 "SimplifyJobs:6a9378a8-2a47-4aa5-9d9b-5187d45c7f4d": {
 "cross": "ima financial group|business intelligence developer|wichita ks",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -12838,6 +12895,11 @@
 "SimplifyJobs:6bd9b720-b688-4436-b0fe-a96710105de2": {
 "cross": "sallie mae|engineer 1|indianapolis in",
 "first_seen": "2026-10-19T17:43:42+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:6be8579a-0d61-41e4-beeb-9bdb25081a09": {
+"cross": "trane technologies|accelerated development program ai analytics|davidson nc",
+"first_seen": "2026-12-21T17:50:17+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:6bec143b-993b-452d-9160-eaf0e3084331": {
@@ -15298,6 +15360,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:80442171-1715-4bbd-bacd-1a4a0d6ccb04": {
+"cross": "texas a m university system|software applications developer 1|college station tx",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"page": "43db0cb5-8078-81b8-b50e-f09f904a9952",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:80493332-3c89-4c41-ac25-0143b349ecbc": {
 "cross": "nvidia|technical product marketing engineer robotics simulation|santa clara ca",
 "first_seen": "2026-10-20T01:12:56+00:00",
@@ -17258,6 +17327,11 @@
 "cross": "synhawk|member of technical staff junior ai researcher|sf",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:900a098e-2016-4938-984d-6caff310beab": {
+"cross": "eversource energy|associate analyst project controls risk management|hooksett nh",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:90126943-996a-4235-bb88-26c2405d1cde": {
 "cross": "n1 health|associate data ops engineer|boston ma",
@@ -19329,6 +19403,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:a0ff7708-eecd-4cca-8f73-d062d91a94f2": {
+"cross": "oracle|core infrastructure engineer 2|nashville tn",
+"dup": true,
+"first_seen": "2026-12-21T17:50:17+00:00"
+},
 "SimplifyJobs:a1090125-5984-4a8a-9e90-a82f10f7491d": {
 "cross": "xai|ai tutor chinese|remote in usa",
 "first_seen": "2026-11-12T02:52:16+00:00",
@@ -20868,6 +20947,13 @@
 "cross": "axcelis technologies|software applications engineer 1|beverly ma",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:ae91dd6d-f98c-4147-b689-ea0527c3330d": {
+"cross": "texas a m university college station|software applications developer 1|college station tx",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"page": "43db0cb5-8078-811a-a212-f7b7862af7d4",
+"score": 73,
+"score_v": 1
 },
 "SimplifyJobs:ae9dd466-2e6b-4902-a67b-c2ff7e7b75c4": {
 "cross": "bny|associate full stack engineer|jersey city nj",
@@ -23918,6 +24004,11 @@
 "cross": "msu federal credit union|software engineer front end full stack mobile website core|illinois michigan",
 "first_seen": "2026-11-21T03:54:03+00:00",
 "skip": "non-US location"
+},
+"SimplifyJobs:c93a512e-9b4c-40b8-8bb5-95c796a7541f": {
+"cross": "palisade research|research associate|berkeley ca",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:c943982c-f621-426b-aa3e-90f0098b70f2": {
 "cross": "northrop grumman|software engineer level|el segundo ca",
@@ -29561,6 +29652,13 @@
 "first_seen": "2026-11-28T07:35:25+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:f67c0acf-97b3-4183-90bb-1cae790e81e3": {
+"cross": "rtx|software engineer new grad|annapolis md",
+"first_seen": "2026-12-21T17:50:17+00:00",
+"page": "43db0cb5-8078-81d9-921e-f1a9ffa26187",
+"score": 48,
+"score_v": 1
+},
 "SimplifyJobs:f68a74f0-ffde-43d8-b4f5-2cf015546605": {
 "cross": "avison young|data administrator market intelligence|vancouver bc canada",
 "first_seen": "2026-10-06T00:17:24+00:00",
@@ -30630,8 +30728,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2062,
-"last_success": "2026-12-21T07:48:55+00:00"
+"count": 2069,
+"last_success": "2026-12-21T17:50:17+00:00"
 }
 }
 }
