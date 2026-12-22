@@ -1,7 +1,23 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-22T00:24:11+00:00",
-"pending_digest": [],
+"last_run": "2026-12-22T06:59:02+00:00",
+"pending_digest": [
+{
+"rt": "Platform",
+"t": "Seagate Technology - Test Infrastructure Software Engineer",
+"u": "https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/?ats=successfactors"
+},
+{
+"rt": "Other SWE",
+"t": "Trimble - Software Engineer",
+"u": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531"
+},
+{
+"rt": "Other SWE",
+"t": "Lasting Change - AI Applications Developer",
+"u": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650554"
+}
+],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -1445,6 +1461,13 @@
 "cross": "cadence design systems|lead software engineer mesh generation|san jose ca",
 "first_seen": "2026-10-28T00:26:34+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:0af94a02-ac66-4fee-935b-05d008b6f28a": {
+"cross": "trimble|software engineer|westminster co",
+"first_seen": "2026-12-22T06:59:02+00:00",
+"page": "43eb0cb5-8078-81a7-a18f-fd234e96c3cc",
+"score": 63,
+"score_v": 1
 },
 "SimplifyJobs:0b03f09e-f8ed-4344-8984-f9e750cc2440": {
 "cross": "microsoft|software engineer securing ai|redmond wa",
@@ -5096,6 +5119,11 @@
 "first_seen": "2026-10-15T04:29:03+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:2a0a8c2b-0621-4a69-81de-9f0d30de99e8": {
+"cross": "verisk|data analyst commercial property insurance programs|jersey city nj",
+"first_seen": "2026-12-22T06:59:02+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:2a0c1265-8e46-48e4-9097-a1399cff3451": {
 "cross": "apogee engineering|junior systems engineer|wright patterson afb oh",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -5351,6 +5379,11 @@
 "cross": "beta technologies|erp master data specialist|south burlington vt",
 "first_seen": "2026-11-13T00:10:45+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:2bfd2002-e066-40eb-95b8-631efd3caa12": {
+"cross": "seagate technology|senior engineer materials science machine learning|fremont ca",
+"first_seen": "2026-12-22T06:59:02+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:2bfd33ca-a576-43cf-b83d-428a0f935f05": {
 "cross": "emerson electric|software engineer applied ai|austin tx",
@@ -8947,6 +8980,11 @@
 "first_seen": "2026-10-15T18:36:20+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:4b20627d-0c8a-4e6a-8091-a9907c2cb6bb": {
+"cross": "nvidia|postdoctoral researcher new grad quantum simulation and ai research|austin tx santa clara ca",
+"first_seen": "2026-12-22T06:59:02+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:4b22d036-3d08-41c6-8c11-48f020f7c545": {
 "cross": "berkshire hathaway guard insurance companies|full stack developer|alpharetta ga conshohocken pa parsippany troy hills nj scottsdale az wilkes barre pa",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -10543,6 +10581,11 @@
 "cross": "wise|graduate data scientist|austin tx",
 "first_seen": "2026-11-11T00:35:14+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:585dacf2-b1f5-4a50-be35-f9d62be4aa79": {
+"cross": "yunex traffic|graduate production data engineer|dorset uk",
+"first_seen": "2026-12-22T06:59:02+00:00",
+"skip": "non-US location"
 },
 "SimplifyJobs:585f5e28-8a7b-4cf2-a234-4dcd672412ef": {
 "cross": "adobe|applied scientist|san jose ca",
@@ -13721,6 +13764,13 @@
 "first_seen": "2026-11-13T07:11:19+00:00",
 "page": "417b0cb5-8078-8150-8d47-c2d0007ec776",
 "score": 56,
+"score_v": 1
+},
+"SimplifyJobs:7318422d-42da-4f8a-8144-95e27d485c1f": {
+"cross": "seagate technology|test infrastructure software engineer|longmont co shakopee mn",
+"first_seen": "2026-12-22T06:59:02+00:00",
+"page": "43eb0cb5-8078-8181-9587-d902066437a6",
+"score": 73,
 "score_v": 1
 },
 "SimplifyJobs:73292424-f766-4523-9adf-574b6dcc5a53": {
@@ -19926,6 +19976,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:a4fc1736-e338-4898-afef-b59d3801a174": {
+"cross": "lasting change|data solutions associate|fort wayne in",
+"first_seen": "2026-12-22T06:59:02+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:a5015239-b0f5-4194-ba7b-fc8c2eac8c28": {
 "cross": "motional|motion planning engineer trajectory generation|boston ma las vegas nv pittsburgh pa remote in usa",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -20267,6 +20322,13 @@
 "cross": "xaira therapeutics|ai resident computational protein design|seattle wa",
 "first_seen": "2026-10-04T00:00:24+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:a82dc909-49e0-42a7-b73e-88253574710e": {
+"cross": "lasting change|ai applications developer|fort wayne in",
+"first_seen": "2026-12-22T06:59:02+00:00",
+"page": "43eb0cb5-8078-81ad-ac87-c597a79f8ae9",
+"score": 56,
+"score_v": 1
 },
 "SimplifyJobs:a8350902-0f34-40bd-9063-886ed9f35b6e": {
 "cross": "spacex|software engineer|washington dc",
@@ -24624,6 +24686,11 @@
 "cross": "johns hopkins applied physics laboratory|engineer analyst graduate|laurel md",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:cd8a6c3c-227a-495b-8626-a65ccf2bdb26": {
+"cross": "super micro computer|software engineer|san jose ca",
+"dup": true,
+"first_seen": "2026-12-22T06:59:02+00:00"
 },
 "SimplifyJobs:cd9d19c7-f330-48bf-9f7d-7595a948d952": {
 "cross": "nationsbenefits|data engineer 1|plantation fl",
@@ -30828,8 +30895,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2067,
-"last_success": "2026-12-22T00:24:11+00:00"
+"count": 2071,
+"last_success": "2026-12-22T06:59:02+00:00"
 }
 }
 }
