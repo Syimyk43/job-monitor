@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-22T06:59:02+00:00",
+"last_run": "2026-12-22T14:55:02+00:00",
 "pending_digest": [
 {
 "rt": "Platform",
@@ -16,6 +16,11 @@
 "rt": "Other SWE",
 "t": "Lasting Change - AI Applications Developer",
 "u": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650554"
+},
+{
+"rt": "Other SWE",
+"t": "NVIDIA - System Software Engineer New Grad",
+"u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573"
 }
 ],
 "seen": {
@@ -10166,6 +10171,11 @@
 "score": 73,
 "score_v": 1
 },
+"SimplifyJobs:54793fd0-ae70-4f51-96ae-2615d1a0a68b": {
+"cross": "zurich insurance|associate software engineer|bristol uk",
+"first_seen": "2026-12-22T14:55:02+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:5494c5a6-9c5b-48aa-9cdf-859763fa973a": {
 "cross": "gartner|associate data analyst insights and product analytics|irving tx stamford ct",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -13173,6 +13183,11 @@
 "SimplifyJobs:6e0e49d7-3f42-454e-9884-85f4bdf8c139": {
 "cross": "salesforce|ai labs rotational fellow emerging talent|nyc sf seattle wa",
 "first_seen": "2026-10-17T00:21:11+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:6e0e913e-20e2-4241-bd4a-543aecbe41ce": {
+"cross": "spacex|ai tutor irish|remote in uk",
+"first_seen": "2026-12-22T14:55:02+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:6e17f37b-bf04-4365-bb04-224484e6f616": {
@@ -16335,6 +16350,11 @@
 "first_seen": "2026-12-11T17:59:35+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:87ac220d-4bfd-4c5e-8cc9-6987aa2bb630": {
+"cross": "ubs|gm distribution quantitative analyst engineer|london uk",
+"first_seen": "2026-12-22T14:55:02+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:87af3741-b7cb-43fd-b696-2903c7914802": {
 "cross": "omnicom group|associate marketing science|chicago il",
 "first_seen": "2026-10-07T13:12:03+00:00",
@@ -17046,6 +17066,11 @@
 "SimplifyJobs:8cf72dd6-f0f9-40d1-85c5-813990262e3e": {
 "cross": "johns hopkins applied physics laboratory|data scientist engineer new grad analytic capabilities|laurel md",
 "first_seen": "2026-10-01T21:15:18+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:8d02c926-6569-44c7-b8dd-56be760c5850": {
+"cross": "broad institute|computational associate 1|cambridge ma",
+"first_seen": "2026-12-22T14:55:02+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:8d034128-2890-424c-8eaf-9da47edf8fd2": {
@@ -27398,6 +27423,13 @@
 "first_seen": "2026-12-03T19:55:51+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:e35d18ac-e509-451b-a45c-0f855f65e5ba": {
+"cross": "nvidia|system software engineer new grad|united states",
+"first_seen": "2026-12-22T14:55:02+00:00",
+"page": "43eb0cb5-8078-8177-a6de-c0b69cb90dec",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:e378868f-b3aa-4e52-bb5c-b35ece9f0d2f": {
 "cross": "lp analyst|lp analyst|dallas tx",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -29839,6 +29871,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:f6f90c25-af0d-4612-bf8c-1dcfcfc782e5": {
+"cross": "affirm|software engineer 1|remote in canada",
+"first_seen": "2026-12-22T14:55:02+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:f6febc48-5f58-4641-9817-d7db2ff67c92": {
 "cross": "thales|data science apprentice|crawley uk",
 "first_seen": "2026-10-05T01:53:08+00:00",
@@ -30895,8 +30932,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2071,
-"last_success": "2026-12-22T06:59:02+00:00"
+"count": 2066,
+"last_success": "2026-12-22T14:55:02+00:00"
 }
 }
 }
