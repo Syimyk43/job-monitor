@@ -1,7 +1,13 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-22T20:47:24+00:00",
-"pending_digest": [],
+"last_run": "2026-12-23T01:14:54+00:00",
+"pending_digest": [
+{
+"rt": "Other SWE",
+"t": "Tangram Flex - Software Engineer 1",
+"u": "https://tangramflex.bamboohr.com/careers/157/"
+}
+],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -2977,6 +2983,11 @@
 "cross": "tiktok|machine learning engineer new grad data search visual search|san jose ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:18acb3ba-d391-4e79-9cb3-69d162301d5a": {
+"cross": "iowa state university|software developer 1|ames ia",
+"dup": true,
+"first_seen": "2026-12-23T01:14:54+00:00"
 },
 "SimplifyJobs:18ba4a82-61a3-43d2-b095-4bc32de8bac1": {
 "cross": "tsmg|ai ml data contributor data labeling content evaluation|nyc",
@@ -7283,6 +7294,11 @@
 "score": 48,
 "score_v": 1
 },
+"SimplifyJobs:3c1aa662-1da8-43e9-8e8b-693c81c854a6": {
+"cross": "medicus economics|early career health data analyst using r|boston ma",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:3c3ebea2-2295-48b9-9150-700414ddb4e5": {
 "cross": "icapital network|alternative data management analyst|stamford ct",
 "first_seen": "2026-10-20T23:21:07+00:00",
@@ -10326,6 +10342,11 @@
 "first_seen": "2026-10-30T08:31:10+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:55bf01fc-9cca-4f3d-bfe8-15aff8bb8efe": {
+"cross": "asrc federal|geospatial technician 1|suitland silver hill md",
+"dup": true,
+"first_seen": "2026-12-23T01:14:54+00:00"
+},
 "SimplifyJobs:55c4cf2d-b5d2-445e-b104-ba4e1afdcee9": {
 "cross": "shift|graduate data scientist|london uk",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -13036,6 +13057,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "page": "3ecb0cb5-8078-81e2-8ef5-d43ca1d9ae37",
 "score": 34,
+"score_v": 1
+},
+"SimplifyJobs:6c4b22ee-51ba-421a-9de9-085ca84deb26": {
+"cross": "tangram flex|software engineer 1|dayton oh",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"page": "43fb0cb5-8078-81bd-beb5-dc505660b4b7",
+"score": 73,
 "score_v": 1
 },
 "SimplifyJobs:6c69721d-2f5e-4769-831d-d9080db8ac14": {
@@ -17639,6 +17667,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:917b05e8-828a-49c8-84b4-72a01f742df5": {
+"cross": "wpp media|analyst marketing science analytics|nyc",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:918d30c3-15c3-40d4-9b7e-046d5b46152c": {
 "cross": "frost|trust programmer analyst 1|san antonio tx",
 "first_seen": "2026-10-21T18:14:11+00:00",
@@ -19277,6 +19310,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:9ed945b6-055b-4873-8eb3-156220c1c1c0": {
+"cross": "illinois secretary of state|information systems technician 1|springfield il",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:9ee25097-f93f-4cf5-94fc-b8071589bf17": {
 "cross": "texas sports academy|junior ai software engineer|austin tx",
 "dup": true,
@@ -19779,6 +19817,11 @@
 "cross": "globalfoundries|tapeout engineer new grad|austin tx",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:a2be2dd7-154d-4f9c-92b2-3d232cc5f2ad": {
+"cross": "steigerwaldt land services|forest inventory technician|tomahawk wi",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:a2c7c3af-ac62-4ac5-841d-58cb33ef3910": {
 "cross": "susquehanna international group|market surveillance data and technology analyst|bala cynwyd pa",
@@ -21492,6 +21535,11 @@
 "score": 50,
 "score_v": 1
 },
+"SimplifyJobs:b149d489-dd14-464b-8780-d1906992e426": {
+"cross": "walmart|analyst 1 business analysis and insights health and wellness non store operations|orlando fl",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:b1569ae8-31d5-4b6a-bc63-578b965b0c21": {
 "cross": "ge aerospace|data analytics and applied statistics lead engineer|cheltenham uk",
 "first_seen": "2026-12-17T19:17:04+00:00",
@@ -22614,6 +22662,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:bab3adb2-92e5-4b4f-a7bd-3a93d56322c1": {
+"cross": "scitec|associate staff analyst for mission data processing|boulder co",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:bab3c73f-9824-4c77-9ad6-c7450b4e9ed8": {
 "cross": "cvs health|associate software development engineer conversion|alabama alaska arizona arkansas california colorado connecticut delaware florida georgia hawaii idaho illinois indiana iowa kansas kentucky louisiana maine maryland massachusetts michigan minnesota mississippi missouri montana nyc nebraska nevada new hampshire new jersey new mexico north carolina north dakota ohio oklahoma oregon pennsylvania rhode island south carolina south dakota tennessee texas utah vermont virginia washington washington dc west virginia wisconsin wyoming",
 "first_seen": "2026-10-07T13:12:03+00:00",
@@ -22813,6 +22866,11 @@
 "page": "3f8b0cb5-8078-817a-b9d5-d0687a617d19",
 "score": 63,
 "score_v": 1
+},
+"SimplifyJobs:bc724f3c-03ba-464e-95c5-7b014d9e12f1": {
+"cross": "asrc federal|geospatial technician 1|suitland silver hill md",
+"dup": true,
+"first_seen": "2026-12-23T01:14:54+00:00"
 },
 "SimplifyJobs:bc7dae60-7faf-412b-b7ac-e771ee65f033": {
 "cross": "m t bank|technology development program capacity management|buffalo ny",
@@ -23443,6 +23501,11 @@
 "cross": "viridien|seismic imaging analyst|calgary ab canada",
 "dup": true,
 "first_seen": "2026-10-06T23:45:08+00:00"
+},
+"SimplifyJobs:c2acfb07-e37f-4305-9836-d698d698550d": {
+"cross": "centene|data analyst 1 healthcare analytics|florida missouri north carolina remote in usa",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:c2b4b341-b8e2-4163-a376-c35d05c4e73b": {
 "cross": "canadian tire|data science associate new grad finance rotational program|toronto on canada",
@@ -25880,6 +25943,13 @@
 "score": 73,
 "score_v": 1
 },
+"SimplifyJobs:d66cd60d-b39a-4db1-a633-63220427b693": {
+"cross": "zendrop|ai first fullstack developer early career|west palm beach fl",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"page": "43fb0cb5-8078-811e-a179-fcaa94518945",
+"score": 83,
+"score_v": 1
+},
 "SimplifyJobs:d679fa04-c74e-4987-a9aa-2e381ad6fa52": {
 "cross": "wyetech|software engineer 0 or 1|united states",
 "first_seen": "2026-11-17T09:05:28+00:00",
@@ -26126,6 +26196,13 @@
 "cross": "tiktok|research scientist multiple teams|seattle wa",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:d7f77a23-ce75-47a4-8cf4-c9f143a06fc4": {
+"cross": "nvidia|software engineer new grad full stack|united states",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"page": "43fb0cb5-8078-81c9-973e-ce8bff09955e",
+"score": 75,
+"score_v": 1
 },
 "SimplifyJobs:d807ef83-bb32-4b77-8a67-894a9125e8f1": {
 "cross": "abbvie|ai engineer|north chicago il",
@@ -29817,6 +29894,13 @@
 "score": 43,
 "score_v": 1
 },
+"SimplifyJobs:f611ea58-154b-46b4-b432-75ce50130362": {
+"cross": "amazon|software engineer early career aws data services|arlington county arlington va austin tx boston ma nyc seattle wa",
+"first_seen": "2026-12-23T01:14:54+00:00",
+"page": "43fb0cb5-8078-81dd-931e-dc8d41aafae4",
+"score": 88,
+"score_v": 1
+},
 "SimplifyJobs:f611f1d0-d34a-4790-828f-5c7a4839aaf8": {
 "cross": "motorola|junior software engineer emergency call handling|gatineau qc canada ottawa on canada",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -30977,8 +31061,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2065,
-"last_success": "2026-12-22T20:47:24+00:00"
+"count": 2070,
+"last_success": "2026-12-23T01:14:54+00:00"
 }
 }
 }
