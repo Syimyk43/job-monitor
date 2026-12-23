@@ -1,13 +1,7 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-23T07:47:07+00:00",
-"pending_digest": [
-{
-"rt": "Other SWE",
-"t": "Tangram Flex - Software Engineer 1",
-"u": "https://tangramflex.bamboohr.com/careers/157/"
-}
-],
+"last_run": "2026-12-23T15:42:09+00:00",
+"pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -3247,6 +3241,13 @@
 "cross": "bank of montreal|software developer new grad|toronto on canada",
 "first_seen": "2026-11-10T03:26:45+00:00",
 "skip": "non-US location"
+},
+"SimplifyJobs:1aed3017-5705-4524-a1c8-62c4ef3f9685": {
+"cross": "nokia federal solutions|software engineer 1 ai ml|chantilly va",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"page": "43fb0cb5-8078-8155-ae7b-c54419ec249f",
+"score": 73,
+"score_v": 1
 },
 "SimplifyJobs:1b014c6d-16f7-4573-a4f5-7afe869d2962": {
 "cross": "testing xperts|friedman frontier technical expert|cincinnati oh",
@@ -7265,6 +7266,13 @@
 "score": 63,
 "score_v": 1
 },
+"SimplifyJobs:3bb9d1f0-efc9-44ab-8adb-f47d192cad84": {
+"cross": "aflac|it data engineer 1 ai llm|remote in usa united states",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"page": "43fb0cb5-8078-8124-9373-c2d8efb3d2e8",
+"score": 86,
+"score_v": 1
+},
 "SimplifyJobs:3bbcfa63-20ac-4203-ae5f-f10e9a89efb6": {
 "cross": "leidos|software engineer|huntsville al",
 "first_seen": "2026-10-04T00:00:24+00:00",
@@ -9254,6 +9262,11 @@
 "cross": "butler county regional transit authority|planning technician work program|hamilton oh",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:4d2728dd-a3a4-406c-adca-0e4a77ff8979": {
+"cross": "frontier economics|junior applied ai engineer|london uk",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:4d284738-4d7d-4b47-b60d-aaeda221fb75": {
 "cross": "tyson foods|data engineer 1|springdale ar",
@@ -11405,6 +11418,11 @@
 "page": "3ffb0cb5-8078-8195-8c25-f96b1fb2360e",
 "score": 73,
 "score_v": 1
+},
+"SimplifyJobs:5d96db82-93d0-4ac6-b4f8-93318f39406a": {
+"cross": "cyber b a t|entry cno analyst programmer|maryland",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:5db5a57d-ee6b-4048-96ad-55f2afa5c546": {
 "cross": "johns hopkins applied physics laboratory|systems engineer analyst multi mission planning development|laurel md",
@@ -15811,6 +15829,13 @@
 "cross": "halliburton|senior software developer subsurface applications|calgary ab canada",
 "first_seen": "2026-10-08T23:55:12+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:82de73f2-2156-4192-b53f-44970cc9da4c": {
+"cross": "immersion consulting|analyst junior software engineer|annapolis md",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"page": "43fb0cb5-8078-8128-be2d-cbfbbcab3a6e",
+"score": 68,
+"score_v": 1
 },
 "SimplifyJobs:82f28cf5-7044-47c8-a665-af0c3f24267b": {
 "cross": "analytical mechanics associates|data analyst|indiana",
@@ -20998,6 +21023,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:ad2b1131-c4ce-4633-a2a5-276399662127": {
+"cross": "walmart|software engineer 2|bentonville ar",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"page": "43fb0cb5-8078-8199-adf1-e3fdb6122692",
+"score": 53,
+"score_v": 1
+},
 "SimplifyJobs:ad3343b8-c98c-4523-8ed8-70f2d7589491": {
 "cross": "hewlett packard enterprise|linux software engineer|roseville ca",
 "dup": true,
@@ -21731,6 +21763,11 @@
 "first_seen": "2026-11-02T19:44:07+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:b2d16db5-2dd9-4d5d-a8fb-b486277fd6ff": {
+"cross": "sophos|graduate software developer it services|remote in uk",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:b2db4417-0386-4664-9ffc-25fa2ff7af11": {
 "cross": "dukosi|software engineer|edinburgh uk germany",
 "first_seen": "2026-11-24T06:54:21+00:00",
@@ -22370,6 +22407,13 @@
 "cross": "kbr|jr systems engineer digital engineering course development|chantilly va",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:b8aedef3-6ea7-4b2b-a4d3-44a04d7b2974": {
+"cross": "fortinet|software engineer|sunnyvale ca",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"page": "43fb0cb5-8078-8167-8d4a-c6d010aa9af7",
+"score": 48,
+"score_v": 1
 },
 "SimplifyJobs:b8b1c86d-5736-41e7-b40d-b0f22da261a6": {
 "cross": "lexisnexis risk solutions|software engineer 1 new grad software engineer i|alpharetta ga",
@@ -26646,6 +26690,11 @@
 "first_seen": "2026-10-06T00:17:24+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:dba9449a-a882-46e5-aa03-ccde8756be41": {
+"cross": "grayce|graduate software engineer|bridgend uk",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de": {
 "cross": "microsoft|software engineer red team|redmond wa",
 "first_seen": "2026-12-03T19:55:51+00:00",
@@ -30129,6 +30178,13 @@
 "first_seen": "2026-10-20T23:21:07+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:f857f94a-8bfe-408c-9cf1-f827965c587d": {
+"cross": "dow chemical company|associate software engineer|houston tx midland mi",
+"first_seen": "2026-12-23T15:42:09+00:00",
+"page": "43fb0cb5-8078-8171-bb27-cc9a7ba34bb6",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:f8745f14-2440-4e79-8437-e367a8793d3a": {
 "cross": "noodles company|restaurant team member cashier server|deerfield il",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -31061,8 +31117,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2059,
-"last_success": "2026-12-23T07:47:07+00:00"
+"count": 2055,
+"last_success": "2026-12-23T15:42:09+00:00"
 }
 }
 }
