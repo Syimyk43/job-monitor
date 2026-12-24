@@ -1,18 +1,7 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-24T08:42:30+00:00",
-"pending_digest": [
-{
-"rt": "Data Engineering",
-"t": "CHS - Data Engineer - Associate",
-"u": "https://careers.chsinc.com/job/Inver-Grove-Heights-Data-Engineer,-Associate-MN-55077-1721/1461159000/?ats=successfactors"
-},
-{
-"rt": "Other SWE",
-"t": "Emerson Electric - Software Developer - C#/.NET",
-"u": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844"
-}
-],
+"last_run": "2026-12-24T16:22:36+00:00",
+"pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -1547,6 +1536,13 @@
 "score": 73,
 "score_v": 1
 },
+"SimplifyJobs:0c071038-d579-49bb-b55c-ab016f9cf005": {
+"cross": "general dynamics information technology|software engineer junior|tampa fl",
+"first_seen": "2026-12-24T16:22:36+00:00",
+"page": "440b0cb5-8078-81d2-b830-f31db87e4006",
+"score": 48,
+"score_v": 1
+},
 "SimplifyJobs:0c0e98e9-17b7-4035-b381-670534175dff": {
 "cross": "lawrence livermore national laboratory llnl|explainable ai postdoctoral researcher|livermore ca",
 "first_seen": "2026-10-28T13:28:31+00:00",
@@ -2869,6 +2865,11 @@
 "SimplifyJobs:179e11a1-a541-4256-a6c3-e36544663802": {
 "cross": "studyfetch|ai research assistant machine learning ai|beverly hills ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:17ab38bf-40f6-40f0-be3f-313e9c8c4654": {
+"cross": "lilac solutions|applied ai engineer|berkeley ca",
+"first_seen": "2026-12-24T16:22:36+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:17c55633-7262-4c24-99b6-90524a31f66c": {
@@ -4962,6 +4963,11 @@
 "cross": "avalore|data architect|arlington county arlington va",
 "first_seen": "2026-10-04T16:58:18+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:2810c644-a759-4d73-83c3-e04f2baf4ea1": {
+"cross": "deluxe media|junior data scientist|germany london uk united kingdom",
+"first_seen": "2026-12-24T16:22:36+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:2811b58f-5918-42f5-bcb0-73989dbc4f33": {
 "cross": "simventions|ai machine learning engineer rag pipeline development|dahlgren va",
@@ -13173,6 +13179,11 @@
 "first_seen": "2026-10-07T19:29:32+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:6c797693-8552-44a6-9b4b-f5c7b9ac34f9": {
+"cross": "nimble robotics|forward deployed robotics engineer|cypress tx",
+"first_seen": "2026-12-24T16:22:36+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:6c7f3e00-a634-46ac-9d87-ab5df240dfe2": {
 "cross": "swarm aero|software engineer early career real time systems|sf",
 "first_seen": "2026-10-27T10:25:24+00:00",
@@ -19019,6 +19030,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:9b2f86a1-f316-46c9-a13f-5878390ee0e0": {
+"cross": "amazon|software engineer 1 commerce|sf seattle wa",
+"first_seen": "2026-12-24T16:22:36+00:00",
+"page": "440b0cb5-8078-81b8-8a05-c0de015da040",
+"score": 58,
+"score_v": 1
+},
 "SimplifyJobs:9b32e077-1014-4400-97fe-7645c3f3e997": {
 "cross": "raydar|founding software engineer ai agents|sf",
 "first_seen": "2026-10-30T01:52:38+00:00",
@@ -21507,6 +21525,11 @@
 "cross": "uare ai|software engineer early career|mountain view ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:b0151780-3626-4e59-8346-81bd39748cda": {
+"cross": "amazon|systems development engineer|arlington county arlington va seattle wa",
+"first_seen": "2026-12-24T16:22:36+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:b01dc3a9-e336-4fe6-8dc1-16951ee10f7a": {
 "cross": "itradenetwork|ai ml software engineer|california",
@@ -25238,6 +25261,13 @@
 "first_seen": "2026-12-18T15:42:19+00:00",
 "page": "43ab0cb5-8078-8189-a719-cb6027843aa7",
 "score": 38,
+"score_v": 1
+},
+"SimplifyJobs:cf7f0af9-72b1-4a8f-92de-4ae2cf082a07": {
+"cross": "q2|software engineer fraud detection|cary nc",
+"first_seen": "2026-12-24T16:22:36+00:00",
+"page": "440b0cb5-8078-81b1-8b6b-c4117754df16",
+"score": 63,
 "score_v": 1
 },
 "SimplifyJobs:cf7fc611-231d-4e4a-83b3-64dd553c3dad": {
@@ -31305,8 +31335,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2065,
-"last_success": "2026-12-24T08:42:30+00:00"
+"count": 2071,
+"last_success": "2026-12-24T16:22:36+00:00"
 }
 }
 }
