@@ -1,28 +1,7 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-23T21:14:40+00:00",
-"pending_digest": [
-{
-"rt": "Full Stack",
-"t": "neurohire.ai - Full Stack Developer",
-"u": "https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/apply"
-},
-{
-"rt": "Other SWE",
-"t": "Siemens - Software Engineer - C++ / Digital Logic Design",
-"u": "https://siemens.avature.net/en_US/externaljobs/JobDetail/534061"
-},
-{
-"rt": "Other SWE",
-"t": "Argonne National Laboratory - Assistant Software Engineer - Data Systems",
-"u": "https://argonne.wd1.myworkdayjobs.com/Argonne_Careers/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1"
-},
-{
-"rt": "Other SWE",
-"t": "GreatAmerica Financial Services - Software Engineer 1",
-"u": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1"
-}
-],
+"last_run": "2026-12-24T01:48:33+00:00",
+"pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -4844,6 +4823,11 @@
 "page": "3f4b0cb5-8078-81fd-b395-c37bf05d1d46",
 "score": 73,
 "score_v": 1
+},
+"SimplifyJobs:26d20056-8b66-4b1e-b0b4-1256b43a122a": {
+"cross": "mistral ai|applied scientist|london uk le de france france",
+"first_seen": "2026-12-24T01:48:33+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:26d84509-a16b-4556-99f7-18329fa61191": {
 "cross": "amazon|software development engineer 1 ai ml network infrastructure|cupertino ca",
@@ -16327,6 +16311,13 @@
 "first_seen": "2026-10-20T12:03:08+00:00",
 "skip": "level/role excluded"
 },
+"SimplifyJobs:86494a15-0a2a-4edd-91d3-e46f7f493ca4": {
+"cross": "afl|business intelligence developer|duncan sc",
+"first_seen": "2026-12-24T01:48:33+00:00",
+"page": "440b0cb5-8078-8119-a61c-d0ed0b1600fe",
+"score": 49,
+"score_v": 1
+},
 "SimplifyJobs:8656f790-3742-42b3-ba00-76545c435400": {
 "cross": "spacex|software engineer starlink aviation|redmond wa",
 "first_seen": "2026-12-03T19:55:51+00:00",
@@ -23255,6 +23246,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:beab905f-2ef4-480a-a1f0-38fa811746f4": {
+"cross": "soleo health|junior software engineer|chesterfield mo",
+"first_seen": "2026-12-24T01:48:33+00:00",
+"page": "440b0cb5-8078-812c-9fa1-c3cd3d21b0ae",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:beac125a-716c-4932-b655-12d09a149f60": {
 "cross": "aecom|entry level environmental statistician|grand rapids mi novi mi",
 "first_seen": "2026-10-23T17:50:42+00:00",
@@ -23695,6 +23693,11 @@
 "cross": "verne robotics|robot pilot|sf",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:c33157ef-8b70-4080-b5c6-d41d29458606": {
+"cross": "civitech|researcher|austin tx remote in usa",
+"first_seen": "2026-12-24T01:48:33+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:c33482de-7307-413f-99c7-f5f2aaa2dadd": {
 "cross": "flagship pioneering|ai research scientist|cambridge ma",
@@ -28288,6 +28291,13 @@
 "score": 63,
 "score_v": 1
 },
+"SimplifyJobs:e80e6f22-7750-46f3-b9ac-e060d2647519": {
+"cross": "frost|software engineer 1 financial crimes|austin tx dallas tx fort worth tx houston tx san antonio tx",
+"first_seen": "2026-12-24T01:48:33+00:00",
+"page": "440b0cb5-8078-8156-89fc-ca398f460654",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:e8231525-b405-463f-80ad-8fe73aa6c9db": {
 "cross": "savannah river national laboratory|postdoctoral research associate robotics|aiken sc",
 "first_seen": "2026-12-15T16:59:53+00:00",
@@ -31171,6 +31181,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:ff8a0e8f-352d-4cc4-938c-b9973e245bef": {
+"cross": "genuine parts company|software engineer 1|birmingham al",
+"first_seen": "2026-12-24T01:48:33+00:00",
+"page": "440b0cb5-8078-8113-8140-c6dd91530dce",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:ff8c6de4-ab67-493b-9403-785313a14f0b": {
 "cross": "ttp|graduate software engineer|melbourn royston uk",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -31239,7 +31256,7 @@
 "sources": {
 "simplify": {
 "count": 2062,
-"last_success": "2026-12-23T21:14:40+00:00"
+"last_success": "2026-12-24T01:48:33+00:00"
 }
 }
 }
