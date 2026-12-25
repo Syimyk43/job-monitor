@@ -1,28 +1,7 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-24T21:26:58+00:00",
-"pending_digest": [
-{
-"rt": "Other SWE",
-"t": "Gainwell Technologies - Associate Software Developer",
-"u": "https://jobs.gainwelltechnologies.com/job/Any-city-Associate-Software-Developer-TX-99999/1460540200/?ats=successfactors"
-},
-{
-"rt": "Other SWE",
-"t": "Derex Technologies - Hyland OnBase Developer",
-"u": "https://jobs.smartrecruiters.com/DerexTechnologiesInc/744000168914502"
-},
-{
-"rt": "Other SWE",
-"t": "Hewlett Packard Enterprise - Software Engineer 1",
-"u": "https://hpe.wd5.myworkdayjobs.com/WFMathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-3"
-},
-{
-"rt": "Other SWE",
-"t": "PL Marketing - Software Engineer",
-"u": "https://plmarketing.wd12.myworkdayjobs.com/plm/job/Corporate-Office-Newport/Software-Engineer_JR104830"
-}
-],
+"last_run": "2026-12-25T01:42:54+00:00",
+"pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -9907,6 +9886,13 @@
 "score": 58,
 "score_v": 1
 },
+"SimplifyJobs:508b2abd-c90b-447f-8804-f3826e073ed2": {
+"cross": "nova biomedical|software engineer 1|waltham ma",
+"first_seen": "2026-12-25T01:42:54+00:00",
+"page": "441b0cb5-8078-81e8-bdea-ea1e3d772fba",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:50ca81f4-d9ac-4adc-8bc8-76a4a879f365": {
 "cross": "raydar|research product manager|sf",
 "first_seen": "2026-10-30T01:52:38+00:00",
@@ -16962,6 +16948,11 @@
 "first_seen": "2026-11-07T02:19:23+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:8a5f28f3-5805-4926-a38d-c8343643d7b5": {
+"cross": "welocalize|robotics teleoperator|california",
+"dup": true,
+"first_seen": "2026-12-25T01:42:54+00:00"
+},
 "SimplifyJobs:8a6619e9-9864-4a62-9d9f-d526a0eefc73": {
 "cross": "ankura consulting group|university associate forensic data analytics|chicago il",
 "first_seen": "2026-10-23T17:50:42+00:00",
@@ -22328,6 +22319,11 @@
 "first_seen": "2026-10-28T00:26:34+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:b5cf47bb-c128-4437-ba97-5f20a61c250f": {
+"cross": "robertson anschutz schneid crane partners|entry level operations support|westbury ny",
+"first_seen": "2026-12-25T01:42:54+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:b5d78578-847e-43f2-9ade-3b44ae95b38b": {
 "cross": "amentum|junior data engineer|springfield va",
 "first_seen": "2026-11-11T07:03:59+00:00",
@@ -23607,6 +23603,13 @@
 "first_seen": "2026-10-13T03:09:52+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:c09a7d6a-caaa-4820-98b7-82469a8a1b19": {
+"cross": "decision technologies|junior software engineer|washington dc",
+"first_seen": "2026-12-25T01:42:54+00:00",
+"page": "441b0cb5-8078-8151-b66b-d23a4ae56c8f",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:c0be07df-e6cd-4ab4-a518-fafa0fc71025": {
 "cross": "gruve|ai vibe coder|remote in usa",
 "first_seen": "2026-12-02T18:09:10+00:00",
@@ -24831,6 +24834,13 @@
 "cross": "expedia group|graduate machine learning scientist phd|san jose ca seattle wa",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:cb14e7cf-055b-4eff-9e10-ec0e6f3ef684": {
+"cross": "tepa|application developer|alexandria va",
+"first_seen": "2026-12-25T01:42:54+00:00",
+"page": "441b0cb5-8078-8101-bc3e-dcd566515a7b",
+"score": 53,
+"score_v": 1
 },
 "SimplifyJobs:cb16089e-2360-49de-9504-f3bb64793609": {
 "cross": "itc federal|data scientist|redmond wa reston va springfield va",
@@ -26197,6 +26207,11 @@
 "page": "40fb0cb5-8078-81f7-89ad-ec5b8cf67914",
 "score": 44,
 "score_v": 1
+},
+"SimplifyJobs:d5e28ecd-9c69-4b25-a50d-6e1fdaa0b9a2": {
+"cross": "luther seminary|institutional research analyst|st paul mn",
+"first_seen": "2026-12-25T01:42:54+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:d60a7b28-15b3-470d-b806-5a0f00d2746b": {
 "cross": "glean|software engineer|mountain view ca",
@@ -31449,8 +31464,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2083,
-"last_success": "2026-12-24T21:26:58+00:00"
+"count": 2085,
+"last_success": "2026-12-25T01:42:54+00:00"
 }
 }
 }
