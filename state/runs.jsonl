@@ -327,3 +327,4 @@
 {"time": "2026-12-26T08:31:07+00:00", "bootstrap": false, "fetched": 2149, "kept": 0, "created": 0, "dupes": 0, "skipped": {"not a target role": 1}, "errors": [], "backfilled": 0, "seconds": 0.2}
 {"time": "2026-12-26T15:13:27+00:00", "bootstrap": false, "fetched": 2214, "kept": 28, "created": 28, "dupes": 3, "skipped": {"not a target role": 24, "non-US location": 9, "level/role excluded": 8}, "errors": [], "backfilled": 0, "seconds": 18.5}
 {"time": "2026-12-26T19:39:30+00:00", "bootstrap": false, "fetched": 2247, "kept": 11, "created": 11, "dupes": 1, "skipped": {"not a target role": 19, "non-US location": 2}, "errors": [], "backfilled": 0, "seconds": 7.4}
+{"time": "2026-12-26T23:34:54+00:00", "bootstrap": false, "fetched": 2253, "kept": 3, "created": 3, "dupes": 0, "skipped": {"not a target role": 2, "level/role excluded": 1}, "errors": [], "backfilled": 0, "seconds": 2.1}

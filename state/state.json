@@ -1,7 +1,23 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-26T19:39:30+00:00",
-"pending_digest": [],
+"last_run": "2026-12-26T23:34:54+00:00",
+"pending_digest": [
+{
+"rt": "Other SWE",
+"t": "People, Technology and Processes - Web Developer / Graphics Design Specialist",
+"u": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291103"
+},
+{
+"rt": "Other SWE",
+"t": "People, Technology and Processes - Web Developer / Graphics Design Specialist",
+"u": "https://www.paycomonline.net/v4/ats/web.php/portal/f22e334739b721bd200b05e79dc87de5/jobs/291223"
+},
+{
+"rt": "Other SWE",
+"t": "Isuzu North America Corporation - Automotive Diagnostic Software Engineer",
+"u": "https://www.paycomonline.net/v4/ats/web.php/portal/f0c262ee53966c5db93987b5993685e6/jobs/280236"
+}
+],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -3891,6 +3907,11 @@
 "first_seen": "2026-10-26T23:49:49+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:1f098c56-7434-4296-ba16-b8c768271188": {
+"cross": "people technology and processes|gis analyst|white sands missile range nm",
+"first_seen": "2026-12-26T23:34:54+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:1f157731-4fe3-42cc-9738-faf55385e0bf": {
 "cross": "lanteris space systems|simulation software engineer|remote in usa san jose ca",
 "first_seen": "2026-12-26T15:13:27+00:00",
@@ -6011,6 +6032,11 @@
 "first_seen": "2026-10-16T00:18:10+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:2ef21775-ab13-4abd-a33c-3bfbb4d5d18f": {
+"cross": "brewer science|data scientist 1 2 or 3|rolla mo",
+"first_seen": "2026-12-26T23:34:54+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:2f04cf36-aee9-49fa-845e-326106818d30": {
 "cross": "emerson electric|software engineer|austin tx",
 "first_seen": "2026-10-28T00:26:34+00:00",
@@ -8112,6 +8138,11 @@
 "cross": "graphcore|software engineer new grad ai compute libraries performance|bristol uk",
 "first_seen": "2026-10-29T02:47:08+00:00",
 "skip": "non-US location"
+},
+"SimplifyJobs:40898c96-4d33-4996-9b32-8a14a5e6c14c": {
+"cross": "matador resources|gis technician|dallas tx",
+"first_seen": "2026-12-26T23:34:54+00:00",
+"skip": "level/role excluded"
 },
 "SimplifyJobs:408e20cf-c3dc-45af-b899-339fc8e2925a": {
 "cross": "tiktok|machine learning engineer graduate e commerce recommendation foundation|seattle wa",
@@ -22332,6 +22363,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:b022b520-bfd3-423b-b5e9-2ac7f4be4067": {
+"cross": "people technology and processes|web developer graphics design specialist|aberdeen proving ground md",
+"first_seen": "2026-12-26T23:34:54+00:00",
+"page": "442b0cb5-8078-8131-ab54-e74cf9804eb3",
+"score": 34,
+"score_v": 1
+},
 "SimplifyJobs:b027e384-ef72-4db9-8ff3-c63ea36f4583": {
 "cross": "tiktok|machine learning engineer new grad|seattle wa",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -24991,6 +25029,13 @@
 "cross": "nvidia|applied machine learning engineer ai for vlsi design|santa clara ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:c64223fa-b4dd-471a-822a-6dd2cccd085e": {
+"cross": "isuzu north america corporation|automotive diagnostic software engineer|anaheim ca",
+"first_seen": "2026-12-26T23:34:54+00:00",
+"page": "442b0cb5-8078-8189-901e-c7aefd4a8497",
+"score": 48,
+"score_v": 1
 },
 "SimplifyJobs:c64728e0-894f-4440-ac65-00a417c89528": {
 "cross": "guidehouse|data scientist consultant utilities|atlanta ga remote in usa",
@@ -29300,6 +29345,13 @@
 "first_seen": "2026-12-15T16:59:53+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:e6c2365c-4774-4f7d-acce-78707f23bcae": {
+"cross": "people technology and processes|web developer graphics design specialist|fort cavazos tx new mexico",
+"first_seen": "2026-12-26T23:34:54+00:00",
+"page": "442b0cb5-8078-8149-a719-c742449eb8b1",
+"score": 34,
+"score_v": 1
+},
 "SimplifyJobs:e6cacc81-542e-4bda-8cb8-94e57cda058b": {
 "cross": "msci|software engineer|nyc",
 "first_seen": "2026-11-30T13:22:51+00:00",
@@ -32519,8 +32571,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2247,
-"last_success": "2026-12-26T19:39:30+00:00"
+"count": 2253,
+"last_success": "2026-12-26T23:34:54+00:00"
 }
 }
 }
