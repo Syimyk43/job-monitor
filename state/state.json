@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-26T01:40:12+00:00",
+"last_run": "2026-12-26T08:31:07+00:00",
 "pending_digest": [
 {
 "rt": "Other SWE",
@@ -17372,6 +17372,11 @@
 "first_seen": "2026-12-17T14:34:53+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:8beaef2a-df88-4b26-93d9-43c4b47f627d": {
+"cross": "leader bank|ai automation engineer|arlington ma",
+"first_seen": "2026-12-26T08:31:07+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:8c039dc3-d838-4ceb-aaf3-4e5e9e244dd8": {
 "cross": "city of new braunfels|gis technician 1 2 3|new braunfels tx",
 "first_seen": "2026-11-13T00:10:45+00:00",
@@ -31917,8 +31922,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2153,
-"last_success": "2026-12-26T01:40:12+00:00"
+"count": 2149,
+"last_success": "2026-12-26T08:31:07+00:00"
 }
 }
 }
