@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-27T02:49:18+00:00",
+"last_run": "2026-12-27T10:03:55+00:00",
 "pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
@@ -3428,6 +3428,11 @@
 "cross": "zoox|data scientist program manager|foster city ca",
 "first_seen": "2026-11-24T18:49:41+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:1b762872-ce53-47b9-a032-b549472eabfa": {
+"cross": "engie|data analyst 1|iowa city ia",
+"first_seen": "2026-12-27T10:03:55+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:1b859931-1544-478a-bc10-f4d7d0521089": {
 "cross": "bytedance|software engineer graduate ai infrastructure compute|san jose ca",
@@ -8933,6 +8938,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
 },
+"SimplifyJobs:466fb522-b3d0-4055-ba43-527bfc401302": {
+"cross": "domino s|research scientist experience intelligence|ann arbor mi",
+"first_seen": "2026-12-27T10:03:55+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:4678732a-80bc-454e-9353-dffb3d38ba39": {
 "cross": "ghd|graduate data consultant|london uk",
 "first_seen": "2026-10-02T23:13:14+00:00",
@@ -13698,6 +13708,11 @@
 "page": "43fb0cb5-8078-81bd-beb5-dc505660b4b7",
 "score": 73,
 "score_v": 1
+},
+"SimplifyJobs:6c5e3ece-d5bf-432f-8948-ccbbc02353bb": {
+"cross": "numberly|forward deployed engineer ai data analyst|brooklyn ny paris france",
+"first_seen": "2026-12-27T10:03:55+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:6c69721d-2f5e-4769-831d-d9080db8ac14": {
 "cross": "amentum|entry level software engineer|dahlgren va fredericksburg va",
@@ -32655,7 +32670,7 @@
 "sources": {
 "simplify": {
 "count": 2272,
-"last_success": "2026-12-27T02:49:18+00:00"
+"last_success": "2026-12-27T10:03:55+00:00"
 }
 }
 }
