@@ -1,73 +1,7 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-29T11:38:02+00:00",
-"pending_digest": [
-{
-"rt": "Full Stack",
-"t": "Treatspace - Associate Full-Stack Product Engineer",
-"u": "https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward"
-},
-{
-"rt": "Full Stack",
-"t": "Infosys - Java Fullstack Developer",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403"
-},
-{
-"rt": "Other SWE",
-"t": "Infosys - Java Developer",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255401"
-},
-{
-"rt": "Other SWE",
-"t": "Infosys - Java Developer",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597"
-},
-{
-"rt": "Other SWE",
-"t": "BAE Systems - Software Engineer 1",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466"
-},
-{
-"rt": "Other SWE",
-"t": "BAE Systems - Software Engineer 1",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277"
-},
-{
-"rt": "Other SWE",
-"t": "General Atomics - Software Developer 1",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5232607"
-},
-{
-"rt": "Other SWE",
-"t": "General Atomics - Software Developer 1",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239122"
-},
-{
-"rt": "Other SWE",
-"t": "General Atomics - Software Developer 2",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5223369"
-},
-{
-"rt": "Platform",
-"t": "Bitdeer - Site Reliability Engineer Monitoring Platform Software Engineer",
-"u": "https://bitdeer.breezy.hr/p/ed6314823d0c/apply"
-},
-{
-"rt": "Full Stack",
-"t": "United Airlines - Junior Full Stack Developer",
-"u": "https://careers.united.com/us/en/job/WHQ00027118"
-},
-{
-"rt": "Data Engineering",
-"t": "Visa - Data Engineer",
-"u": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Data-Engineer_REF088064W"
-},
-{
-"rt": "Other SWE",
-"t": "AAA Northeast - Google Dialogflow Developer 1",
-"u": "https://aaanortheast.pinpointhq.com/en/postings/6487a980-4b9c-4b35-96f7-e8c3c0194162?ats=pinpointhq"
-}
-],
+"last_run": "2026-12-29T19:52:15+00:00",
+"pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -10078,6 +10012,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:4df9725a-ec43-49ab-8c3c-6f32fb995c9c": {
+"cross": "bny|associate full stack engineer|nyc",
+"first_seen": "2026-12-29T19:52:15+00:00",
+"skip": "non-US location"
+},
 "SimplifyJobs:4e1a6592-51f3-4901-af1c-8c2dd60c51a8": {
 "cross": "turner townsend|corporate responsibility level 4 data analyst apprentice|london uk",
 "first_seen": "2026-10-07T23:45:51+00:00",
@@ -13557,6 +13496,11 @@
 "dup": true,
 "first_seen": "2026-12-18T02:07:37+00:00"
 },
+"SimplifyJobs:68a15b8f-ed43-48ae-b92c-bf5c52e81ee1": {
+"cross": "snap|machine learning engineer|london uk",
+"first_seen": "2026-12-29T19:52:15+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:68a8db52-bc77-4d26-a755-f80315884f5f": {
 "cross": "rtx|software engineer 2|tucson az",
 "dup": true,
@@ -14419,6 +14363,11 @@
 "SimplifyJobs:6f8c758c-6226-484d-afe1-b9ad5f302b81": {
 "cross": "incident io|product engineer graduate|london uk",
 "first_seen": "2026-10-01T21:15:18+00:00",
+"skip": "not a target role"
+},
+"SimplifyJobs:6f8ca952-3513-4c9e-9c58-d878dbf47d69": {
+"cross": "alstom|engineering data analyst|toronto on canada",
+"first_seen": "2026-12-29T19:52:15+00:00",
 "skip": "not a target role"
 },
 "SimplifyJobs:6f937a47-ff54-4faf-8f75-633200d09722": {
@@ -16887,6 +16836,11 @@
 "score": 67,
 "score_v": 1
 },
+"SimplifyJobs:82fe2de8-10a0-4d73-8cf5-cef53b904efc": {
+"cross": "state of hawaii|programmer band a|hawaii",
+"first_seen": "2026-12-29T19:52:15+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:8304bb3a-5c3a-460c-8b36-db592740b8b4": {
 "cross": "pennsylvania state university|research assistant public health sciences|united states",
 "first_seen": "2026-10-02T23:13:14+00:00",
@@ -18107,6 +18061,11 @@
 "page": "41fb0cb5-8078-8111-9f07-dcd1b5c0cc06",
 "score": 63,
 "score_v": 1
+},
+"SimplifyJobs:8bbc1e7e-41ea-4609-aa18-525ea80f01d1": {
+"cross": "washington nationals|junior analyst game strategy|washington dc",
+"first_seen": "2026-12-29T19:52:15+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:8bbd5dc8-0979-4d2b-8b70-56118b3207a3": {
 "cross": "mead hunt|junior automation ai solutions developer|milwaukee wi",
@@ -19769,6 +19728,11 @@
 "SimplifyJobs:9860b985-32f5-4061-92b6-53b33bacbe0c": {
 "cross": "xero|associate engineer back end|calgary ab canada",
 "first_seen": "2026-10-04T16:58:18+00:00",
+"skip": "non-US location"
+},
+"SimplifyJobs:9862ee40-e851-403e-b724-8c49d070d6e7": {
+"cross": "techary|graduate developer|orpington uk",
+"first_seen": "2026-12-29T19:52:15+00:00",
 "skip": "non-US location"
 },
 "SimplifyJobs:9868e2ad-7703-44a2-9e77-0c36692e4ba3": {
@@ -23036,6 +23000,11 @@
 "cross": "illumio|senior full stack engineer|sunnyvale ca",
 "first_seen": "2026-10-04T12:14:46+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:b15dd65f-2233-40b4-90fd-c867f65c35c5": {
+"cross": "city of seattle|network gis assistant 1|seattle wa",
+"first_seen": "2026-12-29T19:52:15+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:b160c2da-eab8-4a59-9b66-181feed9fbdb": {
 "cross": "palantir|forward deployed software engineer new grad|nyc",
@@ -33179,8 +33148,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2312,
-"last_success": "2026-12-29T11:38:02+00:00"
+"count": 2308,
+"last_success": "2026-12-29T19:52:15+00:00"
 }
 }
 }
