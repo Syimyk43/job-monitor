@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-30T01:17:09+00:00",
+"last_run": "2026-12-30T08:32:06+00:00",
 "pending_digest": [
 {
 "rt": "Other SWE",
@@ -1015,6 +1015,11 @@
 "cross": "nuclear graduates|graduate software engineer new grad|united kingdom",
 "first_seen": "2026-10-29T16:51:51+00:00",
 "skip": "non-US location"
+},
+"SimplifyJobs:079b536b-4708-457d-9dfd-55d2feb3944c": {
+"cross": "ohio state university|research administration management analyst cancer trials|columbus oh",
+"first_seen": "2026-12-30T08:32:06+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:079c49ad-86ee-4d90-80de-5d7ec4d99c4a": {
 "cross": "vtg|intelligence analyst 1|vienna va",
@@ -14548,6 +14553,11 @@
 "cross": "abbott|software engineer 1 multiple teams|la jolla san diego ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "page": "3ecb0cb5-8078-81cd-99bc-e74dcd3766e3"
+},
+"SimplifyJobs:71185ac4-908b-49e9-a0cd-fc1c4a9ef15d": {
+"cross": "spacex|ai tutor humanities|remote in usa",
+"first_seen": "2026-12-30T08:32:06+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:71404970-dab6-40df-a5ea-ecf213a2d44e": {
 "cross": "bytedance|research scientist graduate foundation model speech interaction learning|san jose ca",
@@ -33223,8 +33233,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2318,
-"last_success": "2026-12-30T01:17:09+00:00"
+"count": 2309,
+"last_success": "2026-12-30T08:32:06+00:00"
 }
 }
 }
