@@ -1,18 +1,7 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-30T17:13:52+00:00",
-"pending_digest": [
-{
-"rt": "Other SWE",
-"t": "Parsons - Software Engineer",
-"u": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027"
-},
-{
-"rt": "Full Stack",
-"t": "Westat - Full Stack AI Engineer - AWS",
-"u": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=82&siteid=5197&PageType=JobDetails&jobid=945891"
-}
-],
+"last_run": "2026-12-30T22:24:38+00:00",
+"pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -1832,6 +1821,11 @@
 "first_seen": "2026-10-21T07:28:49+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:0e377f74-d7e1-48b9-9e18-c5b084115f35": {
+"cross": "pace analytical services|scientist 1|st rose la",
+"first_seen": "2026-12-30T22:24:38+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:0e385efe-84ce-47c9-8c1a-c3064dd1c7bd": {
 "cross": "analytic partners|marketing science analyst|denver co",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -2956,6 +2950,13 @@
 "first_seen": "2026-10-24T09:04:28+00:00",
 "skip": "level/role excluded"
 },
+"SimplifyJobs:16e494cd-c3f9-4295-afc1-d865bbfac7e0": {
+"cross": "the jackson laboratory|associate scientific software engineer|bar harbor me farmington ct",
+"first_seen": "2026-12-30T22:24:38+00:00",
+"page": "446b0cb5-8078-814f-aade-da3450fbd08c",
+"score": 73,
+"score_v": 1
+},
 "SimplifyJobs:16e568ce-4ec8-4092-98d7-a10de5c94144": {
 "cross": "ribbon|digital signal processing engineer|westford ma",
 "first_seen": "2026-10-20T01:12:56+00:00",
@@ -3634,6 +3635,11 @@
 "cross": "imc trading|graduate software engineer|chicago il",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:1c9a95f3-9922-4703-a24f-3b8da92709f9": {
+"cross": "jb harris group|junior business data analyst|newnan ga",
+"first_seen": "2026-12-30T22:24:38+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:1ca27197-f747-42a8-9d9e-8798f95af621": {
 "cross": "johns hopkins applied physics laboratory|quantum software engineer new grad|laurel md",
@@ -13297,6 +13303,13 @@
 "first_seen": "2026-11-13T15:39:17+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:66c3d1f6-6f0e-4cc7-8fac-6bbe8c6e8b8a": {
+"cross": "visa|software engineer|bellevue wa",
+"first_seen": "2026-12-30T22:24:38+00:00",
+"page": "446b0cb5-8078-81ff-9da7-e094354b7207",
+"score": 63,
+"score_v": 1
+},
 "SimplifyJobs:66dca36d-d991-403a-9c49-113f8c14e214": {
 "cross": "dtcc|data solutions analyst edge program|boston ma tampa fl",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -20212,6 +20225,11 @@
 "first_seen": "2026-10-06T14:07:50+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:9b004247-16ab-46ed-91b4-9c617ed9fa7f": {
+"cross": "nielseniq|insights analyst|ohio",
+"dup": true,
+"first_seen": "2026-12-30T22:24:38+00:00"
+},
 "SimplifyJobs:9b05189a-a5ea-4643-bd30-3e3c59a3d9c7": {
 "cross": "rtx|software engineer 1|binghamton ny",
 "first_seen": "2026-11-28T07:35:25+00:00",
@@ -22739,6 +22757,11 @@
 "first_seen": "2026-12-19T04:56:48+00:00",
 "skip": "non-US location"
 },
+"SimplifyJobs:af02021b-7220-4054-a1b3-4db74eabb1ad": {
+"cross": "rws|ai data specialist maltese|berlin germany birkirkara malta brussels belgium detroit mi london uk melbourne vic australia nyc rome metropolitan city of rome capital italy sf sliema malta valletta malta",
+"first_seen": "2026-12-30T22:24:38+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:af09294d-e31f-49d1-abb4-9a9ec0631b19": {
 "cross": "hewlett packard enterprise|data science graduate|andover ma bloomington mn chippewa falls wi durham nc fort collins co roseville ca san jose ca spring tx sunnyvale ca westford ma",
 "first_seen": "2026-10-06T14:07:50+00:00",
@@ -24478,6 +24501,11 @@
 "page": "3f8b0cb5-8078-817a-b9d5-d0687a617d19",
 "score": 63,
 "score_v": 1
+},
+"SimplifyJobs:bc60f068-c2c8-4f92-bfa7-d0d351a4d1d4": {
+"cross": "lansing board of water light|data analyst 1 strategic planning|lansing mi",
+"first_seen": "2026-12-30T22:24:38+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:bc724f3c-03ba-464e-95c5-7b014d9e12f1": {
 "cross": "asrc federal|geospatial technician 1|suitland silver hill md",
@@ -32996,6 +33024,13 @@
 "first_seen": "2026-10-29T16:51:51+00:00",
 "skip": "level/role excluded"
 },
+"SimplifyJobs:fe34787e-74ec-469e-b5e5-06409210c67f": {
+"cross": "q2|software engineer|austin tx lincoln ne",
+"first_seen": "2026-12-30T22:24:38+00:00",
+"page": "446b0cb5-8078-81d8-9c85-c3c0defeafe2",
+"score": 63,
+"score_v": 1
+},
 "SimplifyJobs:fe420397-a888-4b18-9542-70d65ec4c190": {
 "cross": "pnc financial services|data modeling analyst associate analytics development program|pittsburgh pa tysons va",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -33272,8 +33307,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2311,
-"last_success": "2026-12-30T17:13:52+00:00"
+"count": 2304,
+"last_success": "2026-12-30T22:24:38+00:00"
 }
 }
 }
