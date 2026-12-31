@@ -1,28 +1,7 @@
 {
 "bootstrapped": true,
-"last_run": "2026-12-31T10:35:40+00:00",
-"pending_digest": [
-{
-"rt": "Platform",
-"t": "MITRE - Associate Cloud Developer",
-"u": "https://careers.mitre.org/us/en/job/R117424"
-},
-{
-"rt": "Other SWE",
-"t": "MITRE - Associate Software Engineer",
-"u": "https://careers.mitre.org/us/en/job/R118031"
-},
-{
-"rt": "Platform",
-"t": "MITRE - Associate Systems Engineer",
-"u": "https://careers.mitre.org/us/en/job/R118084"
-},
-{
-"rt": "Other SWE",
-"t": "Agiliti - Associate Software Engineer",
-"u": "https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226"
-}
-],
+"last_run": "2026-12-31T18:07:51+00:00",
+"pending_digest": [],
 "seen": {
 "SimplifyJobs:000e3171-0168-4592-b285-67bb8e84a6a9": {
 "cross": "noblis|data analyst network security|atlantic city nj united states washington dc",
@@ -255,6 +234,11 @@
 "page": "42fb0cb5-8078-8160-96dd-ddfe2134f63d",
 "score": 68,
 "score_v": 1
+},
+"SimplifyJobs:01cedd17-174f-4899-a94b-8f8c77f1867f": {
+"cross": "avera|data scientist|sioux falls sd",
+"first_seen": "2026-12-31T18:07:51+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:01d6f284-838b-4e6b-9d48-1049f46ba65b": {
 "cross": "bcbst|associate data engineer 1|remote in usa",
@@ -1732,6 +1716,11 @@
 "page": "40eb0cb5-8078-8163-8d9a-c36da7882f04",
 "score": 88,
 "score_v": 1
+},
+"SimplifyJobs:0cf77fed-3c34-4add-918b-069d7a20bee6": {
+"cross": "betty|junior insights analyst|london uk",
+"first_seen": "2026-12-31T18:07:51+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:0cfbb61c-d1bc-419f-84c0-28ddb50ae557": {
 "cross": "medpace|shiny app developer|irving tx",
@@ -11180,6 +11169,11 @@
 "first_seen": "2026-10-09T23:10:31+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:55e31092-70d3-4295-b4aa-999b80b2ae8b": {
+"cross": "mass general brigham|postdoctoral research fellowship medical artificial intelligence|boston ma",
+"first_seen": "2026-12-31T18:07:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:55fe963d-7864-4c39-978c-2c3d83b11473": {
 "cross": "evolver|research scientist autonomous systems|palo alto ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -18917,6 +18911,11 @@
 "score": 73,
 "score_v": 1
 },
+"SimplifyJobs:90cc9561-ef65-4a4c-84a5-43a7c77327c5": {
+"cross": "red hawk technologies|entry level ai engineer|cincinnati oh",
+"first_seen": "2026-12-31T18:07:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:90db78c6-5299-42af-be1e-45755a035943": {
 "cross": "amentum|junior software developer|dahlgren va",
 "first_seen": "2026-11-11T00:35:14+00:00",
@@ -19571,6 +19570,11 @@
 "cross": "bytedance|research scientist in ai foundation model infrastructure seed phd|seattle wa",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:95b54e99-9c11-4927-b65f-6b45e61e43c2": {
+"cross": "manulife financial|associate data scientist|boston ma toronto on canada",
+"dup": true,
+"first_seen": "2026-12-31T18:07:51+00:00"
 },
 "SimplifyJobs:95bb0218-23f0-4b2d-a4bd-658b219d9b8b": {
 "cross": "evereve|inventory specialist stores|madison wi",
@@ -24665,6 +24669,11 @@
 "dup": true,
 "first_seen": "2026-10-13T23:05:17+00:00"
 },
+"SimplifyJobs:bcd03f52-929c-4de1-a038-5d7f100f24a2": {
+"cross": "mass general brigham|computer science research fellow|boston ma",
+"first_seen": "2026-12-31T18:07:51+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:bcedcc59-7078-4cdc-adc7-3a47db4c7898": {
 "cross": "asrc federal|associate software engineer|moorestown nj",
 "dup": true,
@@ -25911,6 +25920,11 @@
 "cross": "intel|compiler engineer for ai dsls|austin tx hillsboro or santa clara ca worcester ma",
 "first_seen": "2026-10-28T23:08:11+00:00",
 "skip": "not a target role"
+},
+"SimplifyJobs:c76c6487-b449-4470-956c-d5dd09b1c8bb": {
+"cross": "agiliti|associate software engineer|eden prairie mn",
+"dup": true,
+"first_seen": "2026-12-31T18:07:51+00:00"
 },
 "SimplifyJobs:c77f8420-7208-4029-9150-e1ddeb5131b2": {
 "cross": "stats perform|soccer in stadium analyst|sunderland uk",
@@ -33441,8 +33455,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2293,
-"last_success": "2026-12-31T10:35:40+00:00"
+"count": 2289,
+"last_success": "2026-12-31T18:07:51+00:00"
 }
 }
 }
