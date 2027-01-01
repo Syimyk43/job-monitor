@@ -1,11 +1,16 @@
 {
 "bootstrapped": true,
-"last_run": "2027-01-01T06:36:03+00:00",
+"last_run": "2027-01-01T15:21:35+00:00",
 "pending_digest": [
 {
 "rt": "Other SWE",
 "t": "Medical Mutual of Ohio - Software Developer 1",
 "u": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42"
+},
+{
+"rt": "Other SWE",
+"t": "NetJets - Software Engineer New Grad",
+"u": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors"
 }
 ],
 "seen": {
@@ -1562,6 +1567,11 @@
 "cross": "auto owners insurance|business intelligence developer|lansing mi",
 "dup": true,
 "first_seen": "2026-12-17T23:01:20+00:00"
+},
+"SimplifyJobs:0b8216f8-6b63-4259-8441-160651a2fc7d": {
+"cross": "stuller|product data specialist|lafayette la",
+"first_seen": "2027-01-01T15:21:35+00:00",
+"skip": "not a target role"
 },
 "SimplifyJobs:0b83ecb7-3fce-4a75-906b-8b42252bebce": {
 "cross": "johns hopkins applied physics laboratory|applied algorithms engineer new grad|huntsville al",
@@ -12209,6 +12219,13 @@
 "cross": "caris|associate software engineer clinical software products|irving tx",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "old at setup"
+},
+"SimplifyJobs:5d07a338-7e90-4e44-b20a-fc12e318d0d4": {
+"cross": "netjets|software engineer new grad|columbus oh",
+"first_seen": "2027-01-01T15:21:35+00:00",
+"page": "448b0cb5-8078-81df-b9b8-cee13a3d411b",
+"score": 58,
+"score_v": 1
 },
 "SimplifyJobs:5d0adbaf-c34b-4c5b-bcb0-cab03a0c3297": {
 "cross": "xpeng motors|software engineer new grad computing platform|santa clara ca",
@@ -23822,6 +23839,11 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:b633a177-3145-46d2-8c07-1b4c1004ca92": {
+"cross": "verne robotics|robot pilot|south sf",
+"first_seen": "2027-01-01T15:21:35+00:00",
+"skip": "not a target role"
+},
 "SimplifyJobs:b638e646-a8c7-484b-9b2b-51e2b939e5c6": {
 "cross": "faros ai|software engineer new grad|san mateo ca",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -33498,8 +33520,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2282,
-"last_success": "2027-01-01T06:36:03+00:00"
+"count": 2273,
+"last_success": "2027-01-01T15:21:35+00:00"
 }
 }
 }
