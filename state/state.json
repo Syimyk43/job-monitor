@@ -1,6 +1,6 @@
 {
 "bootstrapped": true,
-"last_run": "2027-01-01T21:47:49+00:00",
+"last_run": "2027-01-02T02:37:44+00:00",
 "pending_digest": [
 {
 "rt": "Other SWE",
@@ -17496,6 +17496,11 @@
 "first_seen": "2026-12-26T15:13:27+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:8647bb31-d14d-4106-9c07-76ab922da1f4": {
+"cross": "britbox international|junior technical architect|london uk",
+"first_seen": "2027-01-02T02:37:44+00:00",
+"skip": "level/role excluded"
+},
 "SimplifyJobs:86494a15-0a2a-4edd-91d3-e46f7f493ca4": {
 "cross": "afl|business intelligence developer|duncan sc",
 "first_seen": "2026-12-24T01:48:33+00:00",
@@ -21048,6 +21053,13 @@
 "cross": "johns hopkins applied physics laboratory|robotics researcher research and exploratory development department robotics group|laurel md",
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "level/role excluded"
+},
+"SimplifyJobs:9fcdcfa8-456c-406a-b2fb-c681aebf6bfd": {
+"cross": "flexi software|junior full stack software engineer|atlanta ga",
+"first_seen": "2027-01-02T02:37:44+00:00",
+"page": "449b0cb5-8078-81b3-891e-ee56d2938920",
+"score": 75,
+"score_v": 1
 },
 "SimplifyJobs:9fce85e5-6d61-4578-96b3-aa1b3536495c": {
 "cross": "wyetech|sigdev analyst 2 ccas accepted|annapolis junction md",
@@ -31937,6 +31949,13 @@
 "first_seen": "2026-10-01T21:15:18+00:00",
 "skip": "not a target role"
 },
+"SimplifyJobs:f3b03198-02a1-45ad-a969-18a559c1d6d5": {
+"cross": "janson|junior data analyst developer|fort cavazos tx",
+"first_seen": "2027-01-02T02:37:44+00:00",
+"page": "449b0cb5-8078-81b8-a90d-e53849401150",
+"score": 81,
+"score_v": 1
+},
 "SimplifyJobs:f3bdb586-bbfb-45b8-95e7-a64529d56300": {
 "cross": "tiktok|machine learning engineer graduate e commerce supply chain logistics llm agent|seattle wa",
 "first_seen": "2026-10-01T21:15:18+00:00",
@@ -33520,8 +33539,8 @@
 },
 "sources": {
 "simplify": {
-"count": 2273,
-"last_success": "2027-01-01T21:47:49+00:00"
+"count": 2276,
+"last_success": "2027-01-02T02:37:44+00:00"
 }
 }
 }
